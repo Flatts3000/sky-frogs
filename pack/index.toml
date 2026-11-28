@@ -426,7 +426,7 @@ hash = "4889c5e7d4a8179b45e68f0ac00119529ed49ba68f20624b36e996bb0d60ddd0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4e47dcd98904b5e53c155a07f8bff61368f42a11c23582373a2b5ea35433f0f6"
+hash = "6d57304063254b99fea5167827cc526dda900acf055ee41e2976d05f41e5c473"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/7F00D00000000001.snbt"
