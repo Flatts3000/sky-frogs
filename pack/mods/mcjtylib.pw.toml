@@ -1,13 +1,13 @@
 name = "McJtyLib"
-filename = "mcjtylib-1.21-9.0.21.jar"
+filename = "mcjtylib-1.21-9.0.23.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ae0cadbb2c3f4fabc955e627f8bbefa281aa5d3f"
+hash = "fc09f1f39684367808c9257800e5efde7654d727"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8256201
+file-id = 9752889
 project-id = 233105

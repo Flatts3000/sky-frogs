@@ -1,13 +1,13 @@
 name = "Sophisticated Storage"
-filename = "sophisticatedstorage-1.21.1-1.5.91.2127.jar"
+filename = "sophisticatedstorage-1.21.1-1.6.22.2244.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "74d5c0a411edfdd521c800fd8813f53c0f9a6f30"
+hash = "970cb64739c9100b40bc2d29f2c73ea1336f31b5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8687896
+file-id = 9806975
 project-id = 619320

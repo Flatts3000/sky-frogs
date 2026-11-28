@@ -78,6 +78,7 @@ Each entry here directly maps to one or more PF category slime variants (see [`p
 | Mod                   | Role                                                                  |
 |-----------------------|------------------------------------------------------------------------|
 | **JEI**               | Recipe browser - non-negotiable                                       |
+| **MezzConfig** (SHIPPED) | Config library JEI requires from 19.76 on (`mezz_config [0.6.10,1.0.0)`); added 2026-11-28 because the JEI update would not load without it |
 | **Jade**              | In-world block info HUD                                               |
 | **Mek Jade Upgrade**  | Show Mekanism multiblock info in Jade                                 |
 | **FTB Library**       | Required for FTB Quests / FTB Chunks / etc.                           |

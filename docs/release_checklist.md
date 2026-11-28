@@ -34,12 +34,12 @@ The loader pin in `pack/pack.toml` (`[versions] neoforge`) needs the same period
 
    Skipping this makes the launch test worthless: it either fails for a reason unrelated to the pack, or passes on a loader you are not shipping. v1.5.3 shipped with no launch test at all because the instance was on 21.1.230 while the pack pinned 21.1.244.
 3. Watch for known-bad builds: **21.1.230** applied the `GuiGraphics` tooltip patch unreliably and crashed some fresh installs at load (Apotheosis `GuiGraphicsAccessor` / `tooltipStack`); fixed by 21.1.233 (v0.13.1). A crash that is fresh-install- or machine-specific and survives reinstalls is a loader-build smell - suspect the pin first.
-4. **After any `packwiz update`, check no mod now demands a newer loader than the pin.** A mod that declares `neoforge [X,)` above the pin does not warn, it refuses to load. Apotheosis forced the pin up twice (21.1.230 -> 233, then 233 -> 244 for Apotheosis 8.6.0 / Apothic Attributes 2.10.1, both `[21.1.235,)`), but it is **no longer the highest floor** - as of 2026-08-30 that is **Supplementaries 3.9.6 at `[21.1.247,]`**, then JEI 19.51 at `[21.1.238,)`, leaving the 21.1.248 pin one patch of headroom. So sweep every jar rather than checking one mod:
+4. **After any `packwiz update`, check no mod now demands a newer loader than the pin.** A mod that declares `neoforge [X,)` above the pin does not warn, it refuses to load. Apotheosis forced the pin up twice (21.1.230 -> 233, then 233 -> 244 for Apotheosis 8.6.0 / Apothic Attributes 2.10.1, both `[21.1.235,)`), but it is **no longer the highest floor** - as of 2026-11-28 that is **Curios 9.6.1 at `[21.1.265,)`**, then Sodium 0.8.14 at `[21.1.262,)`, leaving the 21.1.268 pin three patches of headroom. So sweep every jar rather than checking one mod:
 
    ```sh
    python - <<'PY'
    import zipfile, tomllib, os, re
-   PIN = (21, 1, 248)   # keep in sync with pack/pack.toml
+   PIN = (21, 1, 268)   # keep in sync with pack/pack.toml
    MODS = r"C:\Users\User\curseforge\minecraft\Instances\Sky Frogs\mods"
    for jar in sorted(f for f in os.listdir(MODS) if f.endswith(".jar")):
        try:
