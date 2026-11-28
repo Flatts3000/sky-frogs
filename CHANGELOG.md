@@ -4,6 +4,19 @@ Follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and [SemV
 
 ## [Unreleased]
 
+## [1.8.3] - 2026-11-28
+
+Mod updates and a newer NeoForge.
+
+### Changed
+
+- Updated 55 mods to their latest versions, including Apotheosis, the FTB mods, KubeJS, JEI, Curios, Sodium, Supplementaries, Skyblock Builder and Extended Crafting.
+- NeoForge 21.1.248 -> 21.1.268. The updated Curios needs 21.1.265 or newer.
+
+### Added
+
+- MezzConfig, a library the updated JEI requires.
+
 ## [1.8.2] - 2026-11-28
 
 Quest descriptions updated.

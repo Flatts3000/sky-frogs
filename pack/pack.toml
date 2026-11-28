@@ -1,12 +1,12 @@
 name = "Sky Frogs"
 author = "Flatts3000"
-version = "1.8.2"
+version = "1.8.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1bb6efe023b5f1d00c36d4aa729fad798996c28581db1656fc2ab88a2989431d"
+hash = "1011b35d0a3d8a34f95c874424af4c896a715ced11e947dc8570ec755ddb2e1b"
 
 [versions]
 minecraft = "1.21.1"
