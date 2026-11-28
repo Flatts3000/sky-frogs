@@ -1,13 +1,13 @@
 name = "Sky GUIs"
-filename = "SkyGUIs-21.1.8.jar"
+filename = "SkyGUIs-21.1.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b88a127fdbc4c6d508640a384f7a13f23f7a3fcc"
+hash = "a5e60249c850c17cb2902ec218aa146296b2969b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7282783
+file-id = 8799977
 project-id = 557696

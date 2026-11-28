@@ -1,13 +1,13 @@
 name = "Titanium"
-filename = "titanium-1.21-4.0.50.jar"
+filename = "titanium-1.21-4.0.56.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c57a545f81104c5ee87bf1e0af55a6e87598573b"
+hash = "b7f6cb784d19ad35236b7aeba72b61d1fdab789e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8760562
+file-id = 9627555
 project-id = 287342
