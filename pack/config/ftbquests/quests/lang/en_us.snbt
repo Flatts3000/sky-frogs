@@ -21,18 +21,18 @@
 	chapter_group.0C4F0E0000000004.title: "Tier 4: Tide"
 	chapter_group.0C4F0E0000000007.title: "Completionist"
 	quest.111D15C0DE000001.quest_desc: [
-		"Sky Frogs is built from player feedback - half of every update starts as somebody's message on the community Discord. Bugs, suggestions, screenshots of your pond: it all shapes the pack."
+		"Sky Frogs is shaped by player feedback. Half of every update begins with someone's message on the community Discord. Bugs, suggestions, and screenshots of your pond all help shape the pack."
 		""
 		"Click the &9Discord badge&r floating above this quest to open an invite, or type &bdiscord.gg/r6MhZ73nsM&r into your browser."
 	]
 	quest.111D15C0DE000001.quest_subtitle: "The other frogs are waiting."
 	quest.111D15C0DE000001.title: "Join the Pond"
 	quest.01A8E068925B319F.quest_desc: [
-		"An island of grass, floating in the void. That's the whole world - no ore under it, nowhere to dig."
+		"An island of grass floats in the void. That's the whole world. There's no ore underneath and nowhere to dig."
 		""
-		"Instead, you hatch your own &afrogs&r. Feed one the right slime and it gives back the resource you'd normally mine for."
+		"Instead, you hatch your own &afrogs&r. Feed a frog the right slime and it gives you the resource you would normally mine."
 		""
-		"Follow the quest book. Work from Cave tier up to Void tier, hatch frogs that can eat the Wither and the Ender Dragon."
+		"Follow the quest book. Start at the Cave tier and work up to the Void tier. Hatch frogs that can eat the Wither and the Ender Dragon."
 	]
 	quest.01A8E068925B319F.quest_subtitle: "Start here."
 	quest.01A8E068925B319F.title: "Welcome to Sky Frogs"
@@ -41,14 +41,14 @@
 		""
 		"Sneak-right-click the floor of your dark room to anchor it, then pick &aCave Slime&r from the list and the probe tells you whether it can spawn on that block. Walk off and right-click the air to read it from a distance."
 		""
-		"A slime needs more than one block of clear space, so every block right against your walls reads as blocked. Not a probe error, just the edge of the room being dead floor for them."
+		"A slime needs more than one block of clear space. Every block right next to your walls will show as blocked. This isn't a probe error; it's just that the edge of the room is dead floor for slimes."
 	]
 	quest.6A5B4C3D2E1F0001.quest_subtitle: "It's rarely the light."
 	quest.6A5B4C3D2E1F0001.title: "Why Won't It Spawn?"
 	quest.2F1E0D0C0B0A0001.quest_desc: [
-		"Productive Frogs ships its own book, separate from this one. Every frog, slime, and appliance in the mod has a page, and the multiblock entries project a ghost of the build into the world so you can see where each block goes before you place it."
+		"Productive Frogs comes with its own book, separate from this one. Every frog, slime, and appliance in the mod has a page. The multiblock entries show a ghost of the build in the world so you can see where each block goes before placing it."
 		""
-		"You are handed a copy when you first join. Lost it? A &fbook&r and a &eslime ball&r make another."
+		"You get a copy when you first join. If you lose it, combine a &fbook&r and a &eslime ball&r to make another."
 	]
 	quest.2F1E0D0C0B0A0001.quest_subtitle: "Not this book. The other one."
 	quest.2F1E0D0C0B0A0001.title: "The Field Guide"
@@ -67,27 +67,27 @@
 	quest.1F00000000000020.quest_desc: ["The &eSlime Churn&r bottles slimes instead of spawning them. Load it with a bucket of any &eSlime Milk&r and a stack of empty buckets; it fills each one with that variant's &bBucket of Slime&r, on the same rate, budget, and catalysts as a placed milk pool. Nothing spawns in the world, so there is nothing to chase down."]
 	quest.1F00000000000020.quest_subtitle: "The Milker, in reverse."
 	quest.1F00000000000020.title: "The Slime Churn"
-	quest.1F00000000000005.quest_desc: ["&fFerricore&r is JDT's iron. Set &firon blocks&r against your &ePrimogel Goo&r and each turns into &fRaw Ferricore Ore&r after a couple of minutes; mine it and smelt for a &bFerricore Ingot&r. Stock up, because the Fluid Collector, Fluid Placer, and Item Collector ahead all take ferricore."]
+	quest.1F00000000000005.quest_desc: ["&fFerricore&r is JDT's version of iron. Place &firon blocks&r next to your &ePrimogel Goo&r and each one turns into &fRaw Ferricore Ore&r after a few minutes. Mine it and smelt it for a &bFerricore Ingot&r. Stock up, since the Fluid Collector, Fluid Placer, and Item Collector all need ferricore."]
 	quest.1F00000000000005.quest_subtitle: "JDT's base metal."
 	quest.1F00000000000005.title: "Ferricore Ingot"
 	quest.1F0000000000000E.quest_desc: [
-		"An &eItem Collector&r vacuums up everything that lands on the floor in a radius: &6Froglights&r, slimeballs, stray drops. Sink one into your habitat floor by the frogs and stop walking the platform to pick them up."
+		"An &eItem Collector&r picks up everything that lands on the floor nearby, like &6Froglights&r, slimeballs, and other drops. Place one in your habitat floor by the frogs so you don't have to walk around picking things up."
 		""
-		"It needs an &fender pearl&r alongside a diamond, hoppers, and ferricore, so farm an enderman in the dark room first if you have not."
+		"It needs an &fender pearl&r, a diamond, hoppers, and ferricore. If you haven't already, farm an enderman in the dark room first."
 	]
 	quest.1F0000000000000E.quest_subtitle: "An item magnet."
 	quest.1F0000000000000E.title: "Vacuum the Floor"
 	quest.1F00000000000011.quest_desc: [
 		"The &eExchanging Gadget&r (Building Gadgets 2) swaps one block for another in place: re-skin a wall or refurbish your habitat without tearing it down first."
 		""
-		"You met the &bBuilding Gadget&r as the Enrichment Chamber reward back in Mekanism; the Exchanging Gadget is its counterpart for swapping blocks, not an upgrade of it."
+		"You got the &bBuilding Gadget&r as the Enrichment Chamber reward in Mekanism. The Exchanging Gadget is its counterpart for swapping blocks, not an upgrade."
 	]
 	quest.1F00000000000011.quest_subtitle: "Swap blocks in bulk."
 	quest.1F00000000000011.title: "Exchanging Gadget"
 	quest.1F00000000000014.quest_desc: [
-		"The &eCopy/Paste Gadget&r captures a shape into a &bTemplate&r and stamps it back down anywhere. Build one frog habitat, then paste copies across the platform instead of rebuilding each by hand."
+		"The &eCopy/Paste Gadget&r saves a shape as a &bTemplate&r and lets you place it anywhere. Build one frog habitat, then paste copies across the platform instead of rebuilding each one by hand."
 		""
-		"Your reward, the &bTemplate Manager&r, names and saves those templates so you can reuse them later."
+		"Your reward, the &bTemplate Manager&r, lets you name and save templates so you can reuse them later."
 	]
 	quest.1F00000000000014.quest_subtitle: "Build it twice."
 	quest.1F00000000000014.title: "Copy, Paste"
@@ -101,7 +101,7 @@
 	quest.1F0000000000001A.quest_desc: [
 		"The &eFluid Placer&r is the reverse: it pours from its tank into the block in front of it. Use it to feed a cobblegen its water or lava."
 		""
-		"Pair it with a &eFluid Collector&r for a closed loop: one drains a source, the other places it where you need it."
+		"Pair it with a &eFluid Collector&r to make a closed loop. One drains a source and the other places it where you need it."
 	]
 	quest.1F0000000000001A.quest_subtitle: "Pour fluids, no bucket."
 	quest.1F0000000000001A.title: "Fluid Placer"
@@ -117,7 +117,7 @@
 	quest.21B2C3D4E5F60031.quest_desc: ["Two water sources one block apart make an infinite source in the gap between them."]
 	quest.21B2C3D4E5F60031.quest_subtitle: "An infinite source."
 	quest.21B2C3D4E5F60031.title: "Running Water"
-	quest.2A5700000A570002.quest_desc: ["So far you've fed slimes and smelted Froglights by hand. This chapter automates both: a renewable food-and-breeding supply, then hoppers and furnaces to run the loop without you."]
+	quest.2A5700000A570002.quest_desc: ["So far, you've fed slimes and smelted Froglights by hand. This chapter shows how to automate both. First, set up a renewable food and breeding supply, then use hoppers and furnaces to keep the loop running automatically."]
 	quest.2A5700000A570002.quest_subtitle: "Let the colony run itself."
 	quest.2A5700000A570002.title: "Hands Off"
 	quest.2A5700000A570005.quest_desc: ["With your &eIron Hammer&r, crush cobblestone into gravel, gravel into sand, and sand into &eDust&r. The Dust makes clay later."]
@@ -126,11 +126,11 @@
 	quest.2A5700000A570008.quest_desc: ["Put your &eDust&r in an Oak Barrel full of water and it turns into a block of &fclay&r. Same barrel you use for rainwater."]
 	quest.2A5700000A570008.quest_subtitle: "Dust into clay."
 	quest.2A5700000A570008.title: "Just Add Water"
-	quest.2A5700000A57000B.quest_desc: ["Smelt clay into &eTerracotta&r, and clay balls into bricks for a &eFlower Pot&r. You'll need five terracotta and one flower pot for the &aBotany Pot&r next."]
+	quest.2A5700000A57000B.quest_desc: ["Smelt clay into &eTerracotta&r, and smelt clay balls into bricks for a &eFlower Pot&r. You'll need five terracotta and one flower pot for the &aBotany Pot&r next."]
 	quest.2A5700000A57000B.quest_subtitle: "Clay into terracotta."
 	quest.2A5700000A57000B.title: "Fired Earth"
 	quest.2A5700000A57000F.quest_desc: [
-		"A &aBotany Pot&r is a self-tending planter: add soil and a crop and it grows on its own. Saplings work too - it'll grow a tree."
+		"A &aBotany Pot&r is a self-tending planter. Add soil and a crop, and it grows on its own. Saplings work too; it will grow a tree."
 		""
 		"Plant &asugar cane&r in one for a steady supply of sugar, which you'll need next."
 	]
@@ -145,7 +145,7 @@
 	quest.2A5700000A570018.quest_desc: [
 		"Right-click a block of dirt with a water bottle and it turns to &6mud&r."
 		""
-		"Mud sits just shy of a full block, so dropped items fall straight through it to whatever's below - that's how you'll catch your Froglights. Floor a 3x3 pen with it, nine blocks."
+		"Mud is just a bit shorter than a full block, so dropped items fall straight through to whatever is below. That's how you'll catch your Froglights. Floor a 3x3 pen with mud, using nine blocks."
 	]
 	quest.2A5700000A570018.quest_subtitle: "Wet dirt, on purpose."
 	quest.2A5700000A570018.title: "Make Mud"
@@ -155,7 +155,7 @@
 	quest.2A5700000A57001E.quest_desc: [
 		"Craft an &eIron Furnace&r. Unlike a vanilla one, it can push its output into an adjacent inventory - open it and toggle &eAuto Output&r on."
 		""
-		"Set your frog on the mud floor, run the hoppers into the Iron Furnace, and put a chest on its output side. Now each Froglight the frog drops smelts into iron and lands in the chest on its own."
+		"Set your frog on the mud floor. Connect the hoppers to the Iron Furnace, and put a chest on the output side. Now, each Froglight the frog drops will smelt into iron and land in the chest automatically."
 	]
 	quest.2A5700000A57001E.quest_subtitle: "Smelt while you sleep."
 	quest.2A5700000A57001E.title: "Hands-Free Froglights"
@@ -187,10 +187,10 @@
 	quest.32C3D4E5F6A10001.quest_desc: ["Break oak leaves with a Crook for extra drops: saplings to replant, and the occasional &eSilkworm&r."]
 	quest.32C3D4E5F6A10001.quest_subtitle: "For leaves, gently."
 	quest.32C3D4E5F6A10001.title: "A Crook"
-	quest.32C3D4E5F6A10011.quest_desc: ["Crook oak leaves until a Silkworm drops, then place it on a leaf block. It spreads outward, infesting the leaves around it. Those infested leaves are what give string."]
+	quest.32C3D4E5F6A10011.quest_desc: ["Use a Crook on oak leaves until a Silkworm drops, then place the Silkworm on a leaf block. It will spread outward, infesting the leaves around it. The infested leaves are what give you string."]
 	quest.32C3D4E5F6A10011.quest_subtitle: "Shake the trees."
 	quest.32C3D4E5F6A10011.title: "Silkworms"
-	quest.32C3D4E5F6A10021.quest_desc: ["Once your leaves are &efully infested&r, crook them again and they drop &fstring&r instead of silkworms. Get four."]
+	quest.32C3D4E5F6A10021.quest_desc: ["Once your leaves are &efully infested&r, use the Crook on them again and they will drop &fstring&r instead of silkworms. Collect four pieces of string."]
 	quest.32C3D4E5F6A10021.quest_subtitle: "No spiders required."
 	quest.32C3D4E5F6A10021.title: "String from Silk"
 	quest.32C3D4E5F6A10031.quest_desc: ["Craft a bed from your string. Sleep in it to skip the night and set your spawn point."]
@@ -199,7 +199,7 @@
 	quest.378B93672C31CF5D.quest_desc: [
 		"Your first frog is the &eCave Frog&r. It gets you ingots and other cave resources: iron, copper, gold, and the rest of the cave tier."
 		""
-		"First you need to get the basics done. You need glass for bottles, cobblestone, a mob farm for slime balls. Then you'll be able to hatch your first Cave Frog."
+		"First, get the basics done. You'll need glass for bottles, cobblestone, and a mob farm for slime balls. After that, you'll be able to hatch your first Cave Frog."
 	]
 	quest.378B93672C31CF5D.quest_subtitle: "Everything points at iron."
 	quest.378B93672C31CF5D.title: "The Road to Iron"
@@ -207,9 +207,9 @@
 	quest.43D4E5F6A1B20001.quest_subtitle: "Stone beats fist."
 	quest.43D4E5F6A1B20001.title: "Tools of the Trade"
 	quest.43D4E5F6A1B20011.quest_desc: [
-		"A cobblestone generator makes cobblestone wherever flowing lava runs into water. Mine it and it reforms, so you never run out."
+		"A cobblestone generator creates cobblestone when flowing lava meets water. Just mine the cobblestone, and it will keep coming back, so you'll always have more."
 		""
-		"Let the lava flow into the water, not water onto the lava source: flowing lava makes cobblestone, but a lava source touched by water turns to obsidian."
+		"Let lava flow into water, not the other way around. Flowing lava makes cobblestone, but if water touches a lava source block, it turns into obsidian."
 	]
 	quest.43D4E5F6A1B20011.quest_subtitle: "The first renewable rock."
 	quest.43D4E5F6A1B20011.title: "Cobblestone"
@@ -220,7 +220,7 @@
 	quest.43D4E5F6A1B20031.quest_subtitle: "Sand, meet fire."
 	quest.43D4E5F6A1B20031.title: "Glass"
 	quest.43D4E5F6A1B20041.quest_desc: [
-		"The &eStone Block Generator&r makes cobblestone on its own. Place water on one side, lava on the other, and storage on top."
+		"The &eStone Block Generator&r produces cobblestone automatically. Put water on one side, lava on the other, and place storage above it."
 	]
 	quest.43D4E5F6A1B20041.quest_subtitle: "Rock, on tap."
 	quest.43D4E5F6A1B20041.title: "Stone Block Generator"
@@ -255,63 +255,63 @@
 	quest.570A6E0000000005.quest_subtitle: "Upgrade the barrel."
 	quest.570A6E0000000005.title: "Deeper Barrels"
 	quest.570A6E0000000008.quest_desc: [
-		"A &eStack Upgrade&r doubles how much each slot in a barrel holds. Higher tiers multiply it further, so one barrel can keep up with a frog farm."
+		"A &eStack Upgrade&r lets each slot in a barrel hold twice as much. Higher tier upgrades increase this even more, so one barrel can handle all the drops from your frog farm."
 		""
 		"Craft one and slot it in."
 	]
 	quest.570A6E0000000008.quest_subtitle: "More per slot."
 	quest.570A6E0000000008.title: "Stack 'Em High"
 	quest.570A6E000000000B.quest_desc: [
-		"A &ePickup Upgrade&r makes a barrel pull in items dropped around it. Frog drops land in the barrel instead of on the floor."
+		"A &ePickup Upgrade&r lets a barrel collect items that are dropped nearby. This way, frog drops go straight into the barrel instead of staying on the ground."
 		""
-		"It needs a &asticky piston&r - a piston plus a slime ball. Craft one."
+		"To make it, you'll need a &asticky piston&r, which is just a piston combined with a slime ball. Go ahead and craft one."
 	]
 	quest.570A6E000000000B.quest_subtitle: "It picks up after you."
 	quest.570A6E000000000B.title: "Hands-Free Intake"
 	quest.570A6E000000000E.quest_desc: [
 		"&bCompacting Drawers&r each hold thousands of one resource and auto-convert its nuggets, ingots, and blocks."
 		""
-		"A &eStorage Controller&r links a bunch of them so you can pull from every drawer in one spot. Its recipe normally wants nether quartz, but not in this pack - stone, redstone blocks, and a couple of drawers build it."
+		"A &eStorage Controller&r connects several drawers, so you can access all of them from one place. Normally, the recipe needs nether quartz, but in this pack, you just need stone, redstone blocks, and a couple of drawers."
 	]
 	quest.570A6E000000000E.quest_subtitle: "One block, one item, lots."
 	quest.570A6E000000000E.title: "A Wall of Drawers"
 	quest.570A6E0000000011.quest_desc: [
-		"The last piece for your barrels. A &eStorage Controller&r connects every barrel touching it into one cluster - deposit into the controller or pipe items in and out, and that one block feeds the whole group. A &eStorage Link&r and the &eStorage Tool&r bring in barrels that aren't touching the pile."
+		"This is the last part for your barrels. A &eStorage Controller&r links all barrels that touch it into one group. You can put items into the controller or use pipes to move items in and out, and that one block manages the whole group. Use a &eStorage Link&r and the &eStorage Tool&r to connect barrels that aren't touching the main group."
 		""
-		"It needs no power, and this pack's recipe drops the nether quartz - a repeater where the comparator used to be. The links need &dender pearls&r, which your dark room already produces."
+		"It doesn't need any power, and in this pack, the recipe doesn't use nether quartz. Just use a repeater instead of a comparator. The links require &dender pearls&r, which you can get from your dark room."
 		""
-		"This is the storage you live on until the Infernal tier, where &eRefined Storage&r takes it digital."
+		"You'll use this storage setup until you reach the Infernal tier. At that point, &eRefined Storage&r will let you go digital."
 	]
 	quest.570A6E0000000011.quest_subtitle: "A storage network."
 	quest.570A6E0000000011.title: "One Block, Every Barrel"
 	quest.570A6E0000000014.quest_desc: [
 		"You've got the full storage suite now: upgraded barrels, a drawer wall on a controller, fluid storage, a trash can, and the &eCrafting Station&r that pulls parts straight from the storage next to it."
 		""
-		"This is the storage the rest of the pack builds on. At the Infernal tier, &eRefined Storage&r takes it digital."
+		"This storage system is the foundation for everything else in the pack. When you reach the Infernal tier, you'll switch to digital storage with &eRefined Storage&r."
 	]
 	quest.570A6E0000000014.quest_subtitle: "The whole storage suite."
 	quest.570A6E0000000014.title: "A Place for Everything"
 	quest.570A6E0000000019.quest_desc: [
-		"A &eFluid Drawer&r is a drawer for liquids: it holds one fluid - water, lava, milk, honey - and shows the amount on its face. Planks and a bucket to craft."
+		"A &eFluid Drawer&r stores liquids like water, lava, milk, or honey, and shows how much is inside on the front. You'll need planks and a bucket to craft it."
 		""
 		"It links into the same &eStorage Controller&r as your item drawers, so it joins the network."
 	]
 	quest.570A6E0000000019.quest_subtitle: "Store the fluids too."
 	quest.570A6E0000000019.title: "Liquid Assets"
-	quest.570A6E000000001C.quest_desc: ["A &eBasic Fluid Tank&r stores one fluid in bulk, and it's just &firon&r and &credstone&r - no Mekanism machines or osmium needed. Break it and it keeps what's inside, so you can pick it up full and move it."]
+	quest.570A6E000000001C.quest_desc: ["A &eBasic Fluid Tank&r lets you store a large amount of one fluid. You only need &firon&r and &credstone&r to make it. No Mekanism machines or osmium required. If you break the tank, it keeps its contents, so you can move it while it's full."]
 	quest.570A6E000000001C.quest_subtitle: "A fluid tank."
 	quest.570A6E000000001C.title: "Tanks a Lot"
 	quest.570A6E000000001F.quest_desc: [
 		"An &eItem Trash Can&r permanently deletes any item you feed it."
 		""
-		"Set its filter so it only voids what you choose, then hopper items in."
+		"Set the filter so it only deletes the items you pick, then use a hopper to send items in."
 	]
 	quest.570A6E000000001F.quest_subtitle: "Void the junk."
 	quest.570A6E000000001F.title: "Take Out the Trash"
 	quest.60ADE60000000002.quest_desc: [
 		"The Cave frog gave you metals. The Geode frog gives you gems, starting with lapis."
 		""
-		"Feed the &eSpawnery&r a slime ball, but swap the primer to &credstone&r (cobblestone gave you Cave eggs). It bottles a &dBottle of Geode Frog Eggs&r. Tip it onto water to hatch your Geode frogs."
+		"Put a slime ball into the &eSpawnery&r, but this time use &credstone&r as the primer instead of cobblestone (which gave you Cave eggs). The Spawnery will give you a &dBottle of Geode Frog Eggs&r. Pour it onto water to hatch your Geode frogs."
 	]
 	quest.60ADE60000000002.quest_subtitle: "Tier 2 begins."
 	quest.60ADE60000000002.title: "The Road to Geode"
@@ -325,28 +325,28 @@
 	]
 	quest.60ADE60000000008.quest_subtitle: "The gems open up."
 	quest.60ADE60000000008.title: "First Lapis"
-	quest.60ADE6000000000B.quest_desc: ["Craft a &bLapis Slime in a Bucket&r from a bucket of &credstone Slime Milk&r: four gravel, three sweetslime, and a bottle of Geode Frog Eggs. The Cave frog's last resource seeds the Geode frog's first."]
+	quest.60ADE6000000000B.quest_desc: ["To make a &bLapis Slime in a Bucket&r, use a bucket of &credstone Slime Milk&r, four gravel, three sweetslime, and a bottle of Geode Frog Eggs. The last resource from the Cave frog is what you need to start with the Geode frog."]
 	quest.60ADE6000000000B.quest_subtitle: "Blue slime, bottled."
 	quest.60ADE6000000000B.title: "A Lapis Slime in a Bucket"
 	quest.65F6A1B2C3D40001.quest_desc: [
 		"Two quality-of-life tricks worth knowing:"
 		""
-		"&aSquat Grow&r - repeatedly sneak next to a sapling or crop and it grows. Plant your oak, squat on it a few times, skip the wait."
+		"&aSquat Grow&r lets you speed up plant growth. Just sneak next to a sapling or crop several times and it will grow faster. Plant your oak, sneak a few times, and you won't have to wait long."
 		""
-		"&bFTB Ultimine&r - break a whole tree or crop patch in one go. Bind the &eUltimine&r key under Options -> Controls, then hold it and break one block; every connected log or crop comes with it."
+		"&bFTB Ultimine&r lets you break an entire tree or crop patch at once. Set the &eUltimine&r key in Options under Controls, then hold it and break a block. All connected logs or crops will break together."
 	]
 	quest.65F6A1B2C3D40001.quest_subtitle: "Work less, frog more."
 	quest.65F6A1B2C3D40001.title: "Two Shortcuts"
 	quest.6C1F0A2B3D4E5F61.quest_desc: [
-		"Before you hatch frogs, build a pen they can't jump out of. Frogs jump high, and one that clears the wall is gone into the void. Build tall walls, or cap it with a roof."
+		"Before you hatch frogs, make sure to build a pen they can't escape from. Frogs can jump high, and if one gets over the wall, it will fall into the void. Build high walls or add a roof to keep them safe."
 		""
 		"Sink a &bwater&r pool into the floor, &b3x3 and two deep&r. Eggs hatch there, and a breeding pair lays there; a roomy pool is more reliable than a one-block puddle."
 		""
-		"Tadpoles are fragile: they must stay in the water the couple of minutes it takes them to grow, and one stranded on land dies."
+		"Tadpoles are delicate. They need to stay in water for the few minutes it takes them to grow. If one ends up on land, it won't survive."
 	]
 	quest.6C1F0A2B3D4E5F61.quest_subtitle: "Build them a home."
 	quest.6C1F0A2B3D4E5F61.title: "A Place for Frogs"
-	quest.6C1F0A2B3D4E5F64.quest_desc: ["A &eLead&r ties a frog to a fence so it can't hop off the island. Leash each frog once it grows up."]
+	quest.6C1F0A2B3D4E5F64.quest_desc: ["A &eLead&r lets you tie a frog to a fence, so it can't jump off the island. Once a frog grows up, use a Lead to leash it."]
 	quest.6C1F0A2B3D4E5F64.quest_subtitle: "A leash for the ledge."
 	quest.6C1F0A2B3D4E5F64.title: "Keep Them Close"
 	quest.6C1F0A2B3D4E5F67.quest_desc: ["The &eSlime Milker&r takes a &bSlime in a Bucket&r and, a few seconds later, turns it into a bucket of that slime's milk."]
@@ -355,14 +355,14 @@
 	quest.6C1F0A2B3D4E5F6A.quest_desc: [
 		"Your &aCave Frogs&r will need slimes to eat. First craft an &bIron Slime in a Bucket&r. This is the first of many resource slimes you'll create."
 		""
-		"Hold on to at least one bucket of slime, one bucket of slime milk, or a &6Froglight&r of each resource, or you may have to craft up the chain all over again."
+		"Keep at least one bucket of slime, one bucket of slime milk, or a &6Froglight&r for each resource. Otherwise, you might have to start crafting everything from the beginning if you run out."
 	]
 	quest.6C1F0A2B3D4E5F6A.quest_subtitle: "Iron you can pour."
 	quest.6C1F0A2B3D4E5F6A.title: "Iron Slime in a Bucket"
 	quest.6C1F0A2B3D4E5F6D.quest_desc: [
 		"Run your &bIron Slime in a Bucket&r through the &eSlime Milker&r for a bucket of &bIron Slime Milk&r."
 		""
-		"Empty that bucket on the ground and it spawns &aIron Slimes&r. The pool runs dry after a batch, so catch and milk those slimes for more buckets to keep it going."
+		"Pour the bucket out on the ground to spawn &aIron Slimes&r. The pool will run out after a while, so catch and milk the slimes to get more buckets and keep the process going."
 	]
 	quest.6C1F0A2B3D4E5F6D.quest_subtitle: "Press out the milk."
 	quest.6C1F0A2B3D4E5F6D.title: "Milk It"
@@ -375,7 +375,7 @@
 	quest.6E0DE00000000002.quest_desc: [
 		"You pulled lapis out of the Geode frog. It gives the rest of the geode's stones and gems the same way: tuff, calcite, amethyst, emerald, diamond."
 		""
-		"Same loop as the metals, one resource slime per step. Work it down to diamond."
+		"It's the same process as with metals: use one resource slime for each step. Keep going until you reach diamond."
 	]
 	quest.6E0DE00000000002.quest_subtitle: "The Geode chain opens."
 	quest.6E0DE00000000002.title: "Beyond Lapis"
@@ -388,264 +388,264 @@
 	quest.6E0DE0000000000B.quest_desc: ["Craft a &bDiamond Slime in a Bucket&r, feed your &aGeode Frog&r, and turn in the &6Diamond Froglight&r."]
 	quest.6E0DE0000000000B.quest_subtitle: "From a frog. Really."
 	quest.6E0DE0000000000B.title: "Diamond"
-	quest.6E0DE0000000000E.quest_desc: ["Craft a &bTuff Slime in a Bucket&r from your &elapis milk&r (four gravel, three sweetslime, a bottle of Geode Frog Eggs). Milk it, feed a Geode Frog, and turn in the &6Tuff Froglight&r. Smelt it for tuff."]
+	quest.6E0DE0000000000E.quest_desc: ["To make a &bTuff Slime in a Bucket&r, use your &elapis milk&r, four gravel, three sweetslime, and a bottle of Geode Frog Eggs. Milk the Tuff Slime, feed it to a Geode Frog, and collect the &6Tuff Froglight&r. Smelt the Froglight to get tuff."]
 	quest.6E0DE0000000000E.quest_subtitle: "Rough but useful."
 	quest.6E0DE0000000000E.title: "Tuff"
 	quest.6E0DE00000000011.quest_desc: ["Craft a &bCalcite Slime in a Bucket&r, feed your &aGeode Frog&r, and turn in the &6Calcite Froglight&r."]
 	quest.6E0DE00000000011.quest_subtitle: "The geode's pale shell."
 	quest.6E0DE00000000011.title: "Calcite"
 	quest.6E0DE00000000014.quest_desc: [
-		"Slime Milk sources run dry after so many spawns. A &bBountiful Catalyst&r (two &fsweetslime&r, &fbone meal&r) adds to that count: drop it into a placed &eSlime Milk&r pool and the source lasts longer."
+		"Slime Milk sources will eventually run out after several spawns. You can make them last longer by using a &bBountiful Catalyst&r, which is made from two &fsweetslime&r and &fbone meal&r. Drop it into a &eSlime Milk&r pool to extend its life."
 		""
-		"The buff saves to the source and survives re-bucketing. No cap on this one, so stack as many as you want."
+		"The bonus stays with the source and even works if you pick up and move the pool. There's no limit, so you can use as many as you like."
 	]
 	quest.6E0DE00000000014.quest_subtitle: "More slime per source."
 	quest.6E0DE00000000014.title: "Bountiful Catalyst"
-	quest.6E0DE00000000017.quest_desc: ["A &bRapid Catalyst&r (two &fsweetslime&r, &fsugar&r) shortens the time between spawns. Drop it in the pool like the last one. The speed-up caps out, so a few per source is plenty."]
+	quest.6E0DE00000000017.quest_desc: ["A &bRapid Catalyst&r, made from two &fsweetslime&r and &fsugar&r, makes slimes spawn faster. Drop it into the pool just like before. The speed boost has a limit, so only a few per source are needed."]
 	quest.6E0DE00000000017.quest_subtitle: "Faster slime."
 	quest.6E0DE00000000017.title: "Rapid Catalyst"
-	quest.6E0DE0000000001A.quest_desc: ["A &bTeeming Catalyst&r (two &fsweetslime&r, &fredstone&r) adds another slime to each spawn. Drop it in like the others. Caps out like the Rapid Catalyst, so a few is enough."]
+	quest.6E0DE0000000001A.quest_desc: ["A &bTeeming Catalyst&r, made from two &fsweetslime&r and &fredstone&r, adds an extra slime to each spawn. Drop it into the pool like the other catalysts. There's a limit, so just use a few per source."]
 	quest.6E0DE0000000001A.quest_subtitle: "Bigger batches."
 	quest.6E0DE0000000001A.title: "Teeming Catalyst"
 	quest.6E0DE0000000001D.quest_desc: [
-		"Ring eight &bBountiful Catalysts&r around a &fdiamond&r to craft an &bEndless Catalyst&r, then drop it into a placed &eSlime Milk&r source. That source never runs dry again."
+		"To craft an &bEndless Catalyst&r, surround a &fdiamond&r with eight &bBountiful Catalysts&r. Drop it into a &eSlime Milk&r source, and that source will never run out."
 		""
-		"One per source and you never re-prime it. This is what the diamonds were for."
+		"You only need one Endless Catalyst per source, and you'll never have to recharge it. This is why you saved your diamonds."
 	]
 	quest.6E0DE0000000001D.quest_subtitle: "An endless source."
 	quest.6E0DE0000000001D.title: "Never Runs Dry"
 	quest.6ECA150000000002.quest_desc: [
-		"Mekanism runs on &fosmium&r, and there's no ore to mine for it here. Craft an &bOsmium Slime in a Bucket&r from your &eredstone Slime Milk&r, four stone, three sweetslime, and a bottle of Cave Frog Eggs."
+		"Mekanism needs &fosmium&r, but you can't mine it here. To get it, craft an &bOsmium Slime in a Bucket&r using &eredstone Slime Milk&r, four stone, three sweetslime, and a bottle of Cave Frog Eggs."
 		""
 		"Milk it, feed the slimes to a Cave Frog, and smelt the &6Osmium Froglight&r for osmium."
 	]
 	quest.6ECA150000000002.quest_subtitle: "Mekanism's starter metal."
 	quest.6ECA150000000002.title: "Osmium"
-	quest.6ECA150000000005.quest_desc: ["Mekanism machines run on power. Build a &eHeat Generator&r, the starter, and feed it &fcoal&r (your Cave frog makes it) or a bucket of lava. It's slow, but it powers the early machines."]
+	quest.6ECA150000000005.quest_desc: ["Mekanism machines need power to work. Start by building a &eHeat Generator&r and fuel it with &fcoal&r from your Cave frog or a bucket of lava. It works slowly, but it will run your first machines."]
 	quest.6ECA150000000005.quest_subtitle: "Electricity arrives."
 	quest.6ECA150000000005.title: "First Power"
-	quest.6ECA150000000008.quest_desc: ["The &eMetallurgic Infuser&r presses one material into another, run off your generator's power. It's how you turn iron into &fenriched iron&r, the first step toward steel."]
+	quest.6ECA150000000008.quest_desc: ["The &eMetallurgic Infuser&r uses your generator's power to combine materials. Use it to turn iron into &fenriched iron&r, which is the first step to making steel."]
 	quest.6ECA150000000008.quest_subtitle: "Infuse and combine."
 	quest.6ECA150000000008.title: "The Metallurgic Infuser"
 	quest.6ECA15000000000B.quest_desc: [
-		"In the &eMetallurgic Infuser&r, infuse iron with &fcarbon&r (coal or charcoal) to get &fenriched iron&r, then infuse that with carbon again for &fsteel dust&r. Smelt the dust into a &bSteel Ingot&r."
+		"Put iron and &fcarbon&r (coal or charcoal) into the &eMetallurgic Infuser&r to make &fenriched iron&r. Add more carbon to the enriched iron to get &fsteel dust&r, then smelt the dust to make a &bSteel Ingot&r."
 		""
-		"Steel goes into nearly every Mekanism machine from here on."
+		"You'll need steel for almost every Mekanism machine from this point forward."
 	]
 	quest.6ECA15000000000B.quest_subtitle: "Iron, hardened."
 	quest.6ECA15000000000B.title: "Steel"
-	quest.6ECA15000000000E.quest_desc: ["A &bSteel Casing&r is the shell every Mekanism machine is built around. Craft one; the machines further down this chapter all need it."]
+	quest.6ECA15000000000E.quest_desc: ["Every Mekanism machine is built around a &bSteel Casing&r. Make one now, since you'll need it for all the machines coming up."]
 	quest.6ECA15000000000E.quest_subtitle: "Machine shells."
 	quest.6ECA15000000000E.title: "Steel Casing"
 	quest.6ECA150000000011.quest_desc: [
-		"Steel can be a farmed resource instead of one infuse at a time. In the &eMetallurgic Infuser&r, infuse your &biron Slime Milk&r with &fcarbon&r (coal or charcoal) for a &7Steel Slime in a Bucket&r, the same iron-and-carbon step that makes steel."
+		"You can farm steel instead of making it one piece at a time. In the &eMetallurgic Infuser&r, combine &biron Slime Milk&r with &fcarbon&r (coal or charcoal) to get a &7Steel Slime in a Bucket&r. This uses the same iron and carbon process as before."
 		""
-		"Milk it, feed the slimes to a Cave Frog, and smelt the &6Steel Froglight&r for steel."
+		"Milk the Steel Slime, feed the slimes to a Cave Frog, and smelt the &6Steel Froglight&r to get steel."
 	]
 	quest.6ECA150000000011.quest_subtitle: "Steel, the frog way."
 	quest.6ECA150000000011.title: "Steel Slime"
 	quest.6ECA150000000014.quest_desc: [
-		"A &eWind Generator&r makes power from altitude: the higher it sits, the more it generates. Out here you're already near the top of the world, so it runs well with no fuel, day or night."
+		"A &eWind Generator&r creates power based on how high it is placed. Since you're already near the top of the world, it works well without any fuel, day or night."
 		""
-		"Build one. A couple of &fEnergy Tablets&r cover most of the cost, then it runs passively."
+		"Build a Wind Generator. You'll need a couple of &fEnergy Tablets&r for most of the cost, and once it's set up, it runs on its own."
 	]
 	quest.6ECA150000000014.quest_subtitle: "Free power, breezy."
 	quest.6ECA150000000014.title: "Wind Generator"
-	quest.6ECA150000000017.quest_desc: ["A furnace burns fuel; the &eEnergized Smelter&r runs on the Joules you already make, and faster. It's also the back half of ore-doubling - dusts in, ingots out."]
+	quest.6ECA150000000017.quest_desc: ["While a furnace uses fuel, the &eEnergized Smelter&r runs on the Joules you're already producing and works faster. It also finishes the ore-doubling process: put dusts in, get ingots out."]
 	quest.6ECA150000000017.quest_subtitle: "Powered smelting."
 	quest.6ECA150000000017.title: "Energized Smelter"
 	quest.6ECA15000000001A.quest_desc: [
-		"The &eEnrichment Chamber&r is Mekanism's ore-doubler. Run a metal &6Froglight&r through it and it splits into &btwo dusts&r; feed those to the Energized Smelter and one Froglight becomes &btwo ingots&r."
+		"The &eEnrichment Chamber&r doubles your ores in Mekanism. Put a metal &6Froglight&r in, and it turns into &btwo dusts&r. Then, use the Energized Smelter to turn those dusts into &btwo ingots&r."
 		""
-		"Only metals dust this way. Gem Froglights pass through unchanged, so keep smelting those in a furnace."
+		"Only metal Froglights can be doubled like this. Gem Froglights don't change, so keep using a furnace to smelt those."
 	]
 	quest.6ECA15000000001A.quest_subtitle: "Doubling, electrified."
 	quest.6ECA15000000001A.title: "Enrichment Chamber"
-	quest.70B0000000000002.quest_desc: ["Prime the &eSpawnery&r with your &dEnriched Diamond&r, fueled by a slime ball. Out comes a &2Bottle of Bog Frog Eggs&r."]
+	quest.70B0000000000002.quest_desc: ["Use your &dEnriched Diamond&r to prime the &eSpawnery&r, and power it with a slime ball. This gives you a &2Bottle of Bog Frog Eggs&r."]
 	quest.70B0000000000002.quest_subtitle: "Tier 3 begins."
 	quest.70B0000000000002.title: "The Road to Bog"
-	quest.70B0000000000005.quest_desc: ["Craft a &2Dirt Slime in a Bucket&r from a bucket of &bdiamond Slime Milk&r plus four &amossy cobblestone&r, three sweetslime, and your bottle of Bog Frog Eggs. Every Bog resource after this uses the same craft with the previous resource's Slime Milk."]
+	quest.70B0000000000005.quest_desc: ["To make a &2Dirt Slime in a Bucket&r, combine a bucket of &bdiamond Slime Milk&r, four &amossy cobblestone&r, three sweetslime, and your Bottle of Bog Frog Eggs. For every Bog resource after this, use the same recipe but swap in the previous resource's Slime Milk."]
 	quest.70B0000000000005.quest_subtitle: "Dirt you can pour."
 	quest.70B0000000000005.title: "A Dirt Slime in a Bucket"
-	quest.70B0000000000008.quest_desc: ["Run the Dirt Slime through the &eSlime Milker&r for a bucket of &2Dirt Slime Milk&r. Pour it out and Dirt Slimes start spawning on their own."]
+	quest.70B0000000000008.quest_desc: ["Use the &eSlime Milker&r on the Dirt Slime to get a bucket of &2Dirt Slime Milk&r. Pour it out, and Dirt Slimes will start spawning automatically."]
 	quest.70B0000000000008.quest_subtitle: "Milk the brown."
 	quest.70B0000000000008.title: "A Bucket of Dirt Slime Milk"
 	quest.70B000000000000B.quest_desc: [
-		"Feed Dirt Slimes to your Bog Frog and it drops a &6Dirt Froglight&r. Turn one in, then smelt the rest for dirt - renewable land off the frog."
+		"Feed Dirt Slimes to your Bog Frog, and it will drop a &6Dirt Froglight&r. Submit one, then smelt the rest to get dirt, giving you renewable land from the frog."
 		""
-		"The rest of the Bog chain - mud, clay, moss, mycelium, lily pad - runs off the same loop."
+		"The rest of the Bog chain (mud, clay, moss, mycelium, and lily pad) follows the same process."
 	]
 	quest.70B000000000000B.quest_subtitle: "The Bog's foundation."
 	quest.70B000000000000B.title: "Dirt"
-	quest.70B000000000000E.quest_desc: ["Run a &bdiamond&r through the &eEnrichment Chamber&r to make an &dEnriched Diamond&r. It primes the Spawnery for your first Bog frog."]
+	quest.70B000000000000E.quest_desc: ["Put a &bdiamond&r in the &eEnrichment Chamber&r to make an &dEnriched Diamond&r. Use this to prime the Spawnery for your first Bog frog."]
 	quest.70B000000000000E.quest_subtitle: "Crush it for more."
 	quest.70B000000000000E.title: "Enrich a Diamond"
-	quest.70B0000000000011.quest_desc: ["Infuse &7cobblestone&r with &aBiomass&r in the &eMetallurgic Infuser&r, 10 mB each. Mossy cobblestone is the Bog tier's filler - every slime step in this chain takes four of it."]
+	quest.70B0000000000011.quest_desc: ["In the &eMetallurgic Infuser&r, combine &7cobblestone&r with 10 mB of &aBiomass&r to make mossy cobblestone. Mossy cobblestone is the filler for the Bog tier. Each slime step in this chain needs four."]
 	quest.70B0000000000011.quest_subtitle: "Stone goes green."
 	quest.70B0000000000011.title: "Mossy Cobblestone"
-	quest.70B0000000000014.quest_desc: ["Craft a &eMekanism Crusher&r. Feed it plant matter - saplings, leaves, any spare organics - and it grinds out &aBio Fuel&r."]
+	quest.70B0000000000014.quest_desc: ["Make a &eMekanism Crusher&r and put in plant matter like saplings, leaves, or any extra organics. It will turn them into &aBio Fuel&r."]
 	quest.70B0000000000014.quest_subtitle: "Grind it down."
 	quest.70B0000000000014.title: "The Crusher"
 	quest.70B0000000000017.quest_desc: [
-		"Run plant matter through the &eCrusher&r for &aBio Fuel&r - eight to start."
+		"Put plant matter into the &eCrusher&r to get &aBio Fuel&r. Start with eight pieces."
 		""
-		"The &eMetallurgic Infuser&r takes Bio Fuel as its &bBiomass&r infusion, and that's what turns cobblestone mossy. Keep a stock; the whole Bog chain runs on it."
+		"The &eMetallurgic Infuser&r uses Bio Fuel as &bBiomass&r to turn cobblestone into mossy cobblestone. Keep plenty on hand, since the whole Bog chain depends on it."
 	]
 	quest.70B0000000000017.quest_subtitle: "The swamp's infusion."
 	quest.70B0000000000017.title: "Bio Fuel"
 	quest.71DE000000000002.quest_desc: [
-		"Every Industrial Foregoing machine needs a &eMachine Frame&r as its core. The &ePity Machine Frame&r is the cheapest and takes no plastic: logs, iron, and a block of redstone."
+		"All Industrial Foregoing machines need a &eMachine Frame&r at their core. The &ePity Machine Frame&r is the cheapest option and doesn't need plastic: just logs, iron, and a block of redstone."
 		""
-		"The &bDissolution Chamber&r is built on this one."
+		"You'll use this frame to build the &bDissolution Chamber&r."
 	]
 	quest.71DE000000000002.quest_subtitle: "Industrial Foregoing arrives."
 	quest.71DE000000000002.title: "The Machine Frame"
 	quest.71DE000000000005.quest_desc: [
-		"The &bDissolution Chamber&r runs on &flatex&r. Melt a &6plastic Froglight&r in the &eCrucible&r for a full bucket of it, no rubber trees or Fluid Extractor needed."
+		"The &bDissolution Chamber&r uses &flatex&r to work. Melt a &6plastic Froglight&r in the &eCrucible&r to get a full bucket of latex. No need for rubber trees or a Fluid Extractor."
 		""
-		"Keep a tank of latex on hand for the Chamber."
+		"Keep a tank of latex ready for the Dissolution Chamber."
 	]
 	quest.71DE000000000005.quest_subtitle: "Melt a plastic Froglight in the Crucible."
 	quest.71DE000000000005.title: "A Bucket of Latex"
 	quest.71DE000000000008.quest_desc: [
-		"The &eDissolution Chamber&r dissolves items in a fluid and presses out something new. Here it makes resource slimes: a prior resource, tier filler, sweetslime, and a bit of &flatex&r press into that variant's &bSlime in a Bucket&r. Check JEI for the one you need."
+		"The &eDissolution Chamber&r combines items in a fluid to create something new. For resource slimes, use a prior resource, tier filler, sweetslime, and some &flatex&r to make that variant's &bSlime in a Bucket&r. Check JEI for the exact recipe you need."
 		""
-		"Cave, Geode, and Bog have crafting-table chains too. From &eTide&r on, the Chamber is the only way to make a resource slime."
+		"Cave, Geode, and Bog resources can also be made with crafting-table recipes. Starting with &eTide&r, you'll need the Dissolution Chamber to make resource slimes."
 	]
 	quest.71DE000000000008.quest_subtitle: "The Dissolution Chamber."
 	quest.71DE000000000008.title: "The Slime Engine"
-	quest.71DE00000000000E.quest_desc: ["Prime the &eSpawnery&r with &bpink slime&r, your Bog capstone, for a &bBottle of Tide Frog Eggs&r. Pour it on water to hatch your &eTide Frogs&r."]
+	quest.71DE00000000000E.quest_desc: ["Use &bpink slime&r, the final Bog resource, to prime the &eSpawnery&r and get a &bBottle of Tide Frog Eggs&r. Pour it on water to hatch &eTide Frogs&r."]
 	quest.71DE00000000000E.quest_subtitle: "Prime for the sea."
 	quest.71DE00000000000E.title: "Tide Frog Eggs"
-	quest.71DE000000000014.quest_desc: ["Your first chamber slime. Feed the &eDissolution Chamber&r &bpink slime&r as the prior resource and it presses out a &bBucket of Prismarine Slime&r. JEI has the full recipe."]
+	quest.71DE000000000014.quest_desc: ["For your first chamber slime, use &bpink slime&r as the prior resource in the &eDissolution Chamber&r to make a &bBucket of Prismarine Slime&r. Check JEI for the full recipe."]
 	quest.71DE000000000014.quest_subtitle: "The ocean in a bucket."
 	quest.71DE000000000014.title: "A Bucket of Prismarine Slime"
 	quest.71DE000000000017.quest_desc: [
-		"Run the &bPrismarine Slime&r through a &eSlime Milker&r for &bPrismarine Slime Milk&r."
+		"Use the &eSlime Milker&r on the &bPrismarine Slime&r to get &bPrismarine Slime Milk&r."
 		""
-		"Place the milk and prismarine slimes spawn for your &eTide Frog&r to eat."
+		"Pour out the Prismarine Slime Milk, and Prismarine Slimes will spawn for your &eTide Frog&r to eat."
 	]
 	quest.71DE000000000017.quest_subtitle: "Prismarine Slime Milk."
 	quest.71DE000000000017.title: "Milk It"
 	quest.71DE00000000001A.quest_desc: [
-		"Feed a prismarine slime to a &eTide Frog&r for a &6Prismarine Froglight&r, then smelt it for &fprismarine shards&r."
+		"Feed a Prismarine Slime to a &eTide Frog&r to get a &6Prismarine Froglight&r. Smelt the Froglight to get &fprismarine shards&r."
 		""
-		"&eTide&r is open. The rest of the aquatic resources are in &eDrowned Riches&r."
+		"You now have access to &eTide&r. The rest of the aquatic resources are found in &eDrowned Riches&r."
 	]
 	quest.71DE00000000001A.quest_subtitle: "Tier 4 opens."
 	quest.71DE00000000001A.title: "First Prismarine"
-	quest.79D9A7438B1DD129.quest_desc: ["Start by punching wood. Get an oak log from your first tree."]
+	quest.79D9A7438B1DD129.quest_desc: ["Begin by punching a tree to get an oak log."]
 	quest.79D9A7438B1DD129.quest_subtitle: "Something under your feet."
 	quest.79D9A7438B1DD129.title: "Wood to Stand On"
 	quest.70E0000000000004.quest_desc: [
-		"Powah's base component, and every machine in this chapter needs it. Shapeless: three &fcoal&r, two &bclay&r off your &aBog frog&r, and a lava bucket."
+		"You'll need Powah's base component for every machine in this chapter. To craft it, combine three &fcoal&r, two &bclay&r from your &aBog frog&r, and a lava bucket in any order."
 		""
 		"One craft makes 24, so a single batch covers the &a4&r this asks for and then some."
 	]
 	quest.70E0000000000004.quest_subtitle: "The clay gate."
 	quest.70E0000000000004.title: "Dielectric Paste"
-	quest.70E0000000000007.quest_desc: ["Paste, a tiny capacitor, a &edielectric casing&r, and a plain furnace make the &eFurnator&r, Powah's starter generator. It burns any furnace fuel; &fcoal&r off your &aCave frog&r keeps it fed."]
+	quest.70E0000000000007.quest_desc: ["To make the &eFurnator&r, Powah's starter generator, combine paste, a tiny capacitor, a &edielectric casing&r, and a regular furnace. It burns any furnace fuel, so &fcoal&r from your &aCave frog&r will keep it running."]
 	quest.70E0000000000007.quest_subtitle: "A furnace that makes FE instead of food."
 	quest.70E0000000000007.title: "The Furnator"
 	quest.70E000000000000B.quest_desc: [
-		"An &eEnergy Cell&r buffers power between your generator and your machines, so a draw spike doesn't starve anything."
+		"An &eEnergy Cell&r stores power between your generator and machines, so sudden power use won't leave anything without energy."
 		""
-		"The reward is &ecable facades&r: they hide cable runs inside any block you like."
+		"You'll get &ecable facades&r as a reward. These let you hide cables inside any block you choose."
 	]
 	quest.70E000000000000B.quest_subtitle: "Store it before you spill it."
 	quest.70E000000000000B.title: "Bottled Lightning"
-	quest.70E000000000000E.quest_desc: ["The &eEnergizing Orb&r is Powah's crafting station. Ring it with &eEnergizing Rods&r, feed it FE, and drop materials in to fuse them. Everything past starter tier is built here."]
+	quest.70E000000000000E.quest_desc: ["The &eEnergizing Orb&r is Powah's main crafting station. Surround it with &eEnergizing Rods&r, supply it with FE, and drop in materials to fuse them. You'll use it for everything beyond the starter tier."]
 	quest.70E000000000000E.quest_subtitle: "Crafting, but with voltage."
 	quest.70E000000000000E.title: "The Energizing Orb"
 	quest.70E0000000000011.quest_desc: [
-		"Orb &firon&r and &6gold&r into &eEnergized Steel&r. That first craft satisfies the pack's chamber law: once you've made a resource by hand, the &eDissolution Chamber&r can slime it."
+		"Use the Orb to combine &firon&r and &6gold&r into &eEnergized Steel&r. After you craft it by hand once, the &eDissolution Chamber&r can make it as a slime."
 		""
-		"Chamber a steel into an Energized Steel Slime, feed a &aCave frog&r, and turn in the &6Energized Steel Froglight&r. No more orbing it by hand."
+		"Use the Chamber to turn steel into an Energized Steel Slime, feed it to a &aCave frog&r, and submit the &6Energized Steel Froglight&r. You won't need to use the Orb by hand anymore."
 	]
 	quest.70E0000000000011.quest_subtitle: "Iron and gold walk into an orb."
 	quest.70E0000000000011.title: "Energized Steel"
 	quest.70E0000000000014.quest_desc: [
-		"No uraninite ore out here, but the Orb presses &buraninite&r from &buranium ingots&r. Uranium has no ore either - it's a late link in the &aAll the Ores&r metal chain off your &aCave frog&r (osmium milk onward, same milk-and-eggs craft as the other Cave metals)."
+		"There's no uraninite ore here, but you can use the Orb to make &buraninite&r from &buranium ingots&r. Uranium also doesn't have ore. It's a later step in the &aAll the Ores&r metal chain from your &aCave frog&r (starting with osmium milk, using the same milk-and-eggs recipe as other Cave metals)."
 		""
-		"Raise uranium and feed the Orb. A Cave frog can also split off a Uraninite Slime on its own; either way, one slime scales the farm. Turn in the &6Uraninite Froglight&r."
+		"Grow uranium and use the Orb to process it. Your Cave frog can also produce a Uraninite Slime by itself. Either way, one slime lets you expand your farm. Submit the &6Uraninite Froglight&r."
 	]
 	quest.70E0000000000014.quest_subtitle: "The frog is the uranium mine."
 	quest.70E0000000000014.title: "Uraninite"
 	quest.70E0000000000017.quest_desc: [
 		"Powah's coolant, for reactors and thermo setups. The Orb presses &bDry Ice&r from two &bblue ice&r, and blue ice is 81 &bice&r packed twice - ice comes off your &eTide frog&r."
 		""
-		"Turn in the &6Dry Ice Froglight&r."
+		"Submit the &6Dry Ice Froglight&r."
 	]
 	quest.70E0000000000017.quest_subtitle: "Cold storage."
 	quest.70E0000000000017.title: "Dry Ice"
 	quest.70E000000000001A.quest_desc: [
-		"The Orb turns four &cblaze powder&r into a &cBlazing Crystal&r - two blaze rods' worth, off your &cInfernal frog&r. Make one, chamber it, feed the Infernal frog."
+		"Use the Orb to turn four &cblaze powder&r into a &cBlazing Crystal&r, which is equal to two blaze rods from your &cInfernal frog&r. Make one, use the Chamber to process it, and feed it to the Infernal frog."
 		""
-		"Turn in the &6Blazing Froglight&r."
+		"Submit the &6Blazing Froglight&r."
 	]
 	quest.70E000000000001A.quest_subtitle: "Powder in, crystal out."
 	quest.70E000000000001A.title: "Blazing Crystal"
 	quest.70E000000000001D.quest_desc: [
-		"Orbed from a &bdiamond&r, easy off your Geode frog. The slime rides a &5Void frog&r, so the farm waits for Tier 6."
+		"Make this by using the Orb on a &bdiamond&r, which you can get from your Geode frog. The slime needs a &5Void frog&r to ride, so you'll have to wait until Tier 6 to farm it."
 		""
-		"Turn in the &6Niotic Froglight&r."
+		"Submit the &6Niotic Froglight&r."
 	]
 	quest.70E000000000001D.quest_subtitle: "Diamonds, energized."
 	quest.70E000000000001D.title: "Niotic Crystal"
 	quest.70E0000000000020.quest_desc: [
-		"Orbed from an &aemerald&r, one rung below the top. Like Niotic, the slime is &5Void frog&r work."
+		"Use the Orb on an &aemerald&r to make this, which is just below the top tier. Like Niotic, the slime needs a &5Void frog&r."
 		""
-		"Turn in the &6Spirited Froglight&r."
+		"Submit the &6Spirited Froglight&r."
 	]
 	quest.70E0000000000020.quest_subtitle: "Emeralds with a work ethic."
 	quest.70E0000000000020.title: "Spirited Crystal"
 	quest.70E0000000000023.quest_desc: [
-		"The top of Powah's ladder. The Orb wants a &enether star&r, two redstone blocks, and a block of &cBlazing Crystal&r, and pays out 16 at once. The slime rides a &5Void frog&r, like the rest up here."
+		"This is the highest tier in Powah. Use the Orb with a &enether star&r, two redstone blocks, and a block of &cBlazing Crystal&r to get 16 at once. The slime also needs a &5Void frog&r, like the other top tiers."
 		""
-		"Turn in the &6Nitro Froglight&r."
+		"Submit the &6Nitro Froglight&r."
 	]
 	quest.70E0000000000023.quest_subtitle: "Handle with tongs."
 	quest.70E0000000000023.title: "Nitro Crystal"
 	quest.70E0000000000026.quest_desc: [
-		"The &eReactor&r is a multiblock that runs on &auraninite&r and puts out far more FE than anything else in this chapter. This is what the uraninite farm was for."
+		"The &eReactor&r is a multiblock structure that uses &auraninite&r and produces much more FE than anything else in this chapter. This is why you set up the uraninite farm."
 		""
 		"Build a &eStarter Reactor&r."
 	]
 	quest.70E0000000000026.quest_subtitle: "Serious FE."
 	quest.70E0000000000026.title: "The Uraninite Reactor"
 	quest.70E0000000000029.quest_desc: [
-		"&dFlux Dust&r comes from a Flux Networks ritual: &credstone&r dropped onto &8obsidian&r that sits on &8bedrock&r. Islands from this era of the pack have one bedrock block at bottom-center - dig down at spawn to find it."
+		"To get &dFlux Dust&r, perform a Flux Networks ritual: drop &credstone&r onto &8obsidian&r placed on &8bedrock&r. Islands from this version of the pack have one bedrock block at the bottom center. Dig down at spawn to find it."
 		""
-		"Set obsidian on that block, toss redstone on top, then left-click the obsidian to compress it into dust. No bedrock handy? A crafting grid presses one dust from &credstone&r between two &8obsidian&r."
+		"Place obsidian on the bedrock, throw redstone on top, then left-click the obsidian to turn it into dust. If you don't have bedrock, you can craft one dust by putting &credstone&r between two &8obsidian&r in a crafting grid."
 		""
 		"The first dust primes your &cInfernal frog&r for the rest. Make &a4&r."
 	]
 	quest.70E0000000000029.quest_subtitle: "Your island kept a secret."
 	quest.70E0000000000029.title: "Flux Dust"
-	quest.70E000000000002C.quest_desc: ["You made the dust by hand, so the chamber law is satisfied. Chamber it into a Flux Dust Slime, feed your &cInfernal frog&r, and turn in the &6Flux Dust Froglight&r."]
+	quest.70E000000000002C.quest_desc: ["Since you made the dust by hand, you meet the chamber law. Use the Chamber to make a Flux Dust Slime, feed it to your &cInfernal frog&r, and submit the &6Flux Dust Froglight&r."]
 	quest.70E000000000002C.quest_subtitle: "The frog does wireless too."
 	quest.70E000000000002C.title: "Flux on Tap"
 	quest.70E0000000000031.quest_desc: [
-		"Flux Networks moves power without cables. A &dFlux Controller&r runs the network, a &dPlug&r feeds FE in, a &dPoint&r takes it out - anywhere, any dimension. Reactor on one island, machines on every other."
+		"Flux Networks lets you move power without cables. Use a &dFlux Controller&r to run the network, a &dPlug&r to send FE in, and a &dPoint&r to take it out: anywhere, in any dimension. You can have a reactor on one island and machines on others."
 		""
-		"Build all three."
+		"Build the Flux Controller, Plug, and Point."
 	]
 	quest.70E0000000000031.quest_subtitle: "Power without wires."
 	quest.70E0000000000031.title: "The Network Is Live"
 	quest.7B06000000000002.quest_desc: [
-		"The Bog frog gives the swamp's resources, each made from the one before it: mud from dirt, clay from mud, on down the chain."
+		"The Bog frog provides swamp resources, each made from the previous one: mud from dirt, clay from mud, and so on down the chain."
 		""
-		"Same loop as the earlier tiers: prior &eSlime Milk&r plus four mossy cobblestone, three sweetslime, and a bottle of Bog Frog Eggs makes the next &2Slime in a Bucket&r. Work it down."
+		"Follow the same process as before: combine the previous &eSlime Milk&r, four mossy cobblestone, three sweetslime, and a bottle of Bog Frog Eggs to make the next &2Slime in a Bucket&r. Continue down the chain."
 	]
 	quest.7B06000000000002.quest_subtitle: "The Bog chain opens."
 	quest.7B06000000000002.title: "Beyond Dirt"
-	quest.7B06000000000005.quest_desc: ["Craft a &bMud Slime in a Bucket&r, feed your &aBog Frog&r, and turn in the &6Mud Froglight&r."]
+	quest.7B06000000000005.quest_desc: ["Make a &bMud Slime in a Bucket&r, feed it to your &aBog Frog&r, and submit the &6Mud Froglight&r."]
 	quest.7B06000000000005.quest_subtitle: "Squelch."
 	quest.7B06000000000005.title: "Mud"
 	quest.7B06000000000040.quest_desc: [
-		"Spawns slimes without a milk pool on your floor. Pour any &eSlime Milk&r into the Basin and it spawns that variant's slimes around it, but the milk stays sealed inside the block, so there's no flowing Slime Milk placed in the world."
+		"You can spawn slimes without having a milk pool on your floor. Pour any &eSlime Milk&r into the Basin, and it will spawn that type of slime nearby. The milk stays inside the block, so it doesn't flow into the world."
 		""
-		"Pipe it in or top it up by hand. It's waterloggable, so you can sink it into a pool, and it won't take boss milk."
+		"You can pipe it in or add more by hand. Since it's waterloggable, you can place it in a pool, and it won't use boss milk."
 	]
 	quest.7B06000000000040.quest_subtitle: "Milk that stays put."
 	quest.7B06000000000040.title: "The Slime Milk Basin"
@@ -662,9 +662,9 @@
 	quest.7B06000000000011.quest_subtitle: "A frog's favorite seat."
 	quest.7B06000000000011.title: "Lily Pad"
 	quest.7B06000000000034.quest_desc: [
-		"Right-click a placed &alily pad&r with a &dSweetslime&r to make a &aSweetslimed Lily Pad&r. The nearest frog walks over and perches on it - one frog per pad - and stays put instead of wandering off."
+		"Right-click a &alily pad&r you've placed with a &dSweetslime&r to create a &aSweetslimed Lily Pad&r. The closest frog will walk over and sit on it. Only one frog can use each pad, and it will stay there instead of wandering away."
 		""
-		"It keeps eating its slimes in range and dropping &6Froglights&r on the spot. Set one over a hopper next to a &eSlime Milk&r pool for hands-free collection. Break the pad to free the frog."
+		"The frog will keep eating any slimes nearby and drop &6Froglights&r right there. Place the pad over a hopper next to a &eSlime Milk&r pool to collect them automatically. If you want to free the frog, just break the pad."
 	]
 	quest.7B06000000000034.quest_subtitle: "Pin a frog, no leash."
 	quest.7B06000000000034.title: "A Frog Perch"
@@ -677,14 +677,14 @@
 	quest.7B0600000000001A.quest_desc: [
 		"&fPlastic&r comes from your &elily pad milk&r: smelt the plastic &6Froglight&r for it. The pack removes Industrial Foregoing's normal plastic recipe (smelting dry rubber), so this frog is the &lonly&r source of plastic in the pack."
 		""
-		"Industrial Foregoing machines need plastic to build, so there is no progressing that mod without the Bog frog."
+		"You'll need plastic to build Industrial Foregoing machines, so you can't progress in that mod without the Bog frog."
 	]
 	quest.7B0600000000001A.quest_subtitle: "Slime, refined."
 	quest.7B0600000000001A.title: "Plastic"
 	quest.7B0600000000001D.quest_desc: [
-		"&dPink Slime&r is the last Bog resource, made from your &eplastic milk&r. Smelt the &6Froglight&r for Industrial Foregoing's pink slime."
+		"&dPink Slime&r is the last resource from the Bog frog. Make it from your &eplastic milk&r by smelting the &6Froglight&r to get Industrial Foregoing's pink slime."
 		""
-		"The reward is a full set of tier 2 machine addons - &bSpeed&r, &aEfficiency&r, and &eProcessing&r - to tune your Industrial Foregoing machines."
+		"Your reward is a full set of tier 2 machine addons: &bSpeed&r, &aEfficiency&r, and &eProcessing&r. Use these to upgrade your Industrial Foregoing machines."
 	]
 	quest.7B0600000000001D.quest_subtitle: "The Bog's prize."
 	quest.7B0600000000001D.title: "Pink Slime"
@@ -748,7 +748,7 @@
 	quest.7F0CEFBC82A9F1DB.title: "Phantom Membrane"
 	quest.7F0C0597B23C28B8.title: "Sculk"
 	quest.7F0C4A07248764ED.title: "Shulker Shell"
-	quest.7F0C831A136C804F.quest_desc: ["Every vanilla resource the frogs make, accounted for."]
+	quest.7F0C831A136C804F.quest_desc: ["All the vanilla resources that frogs produce are included."]
 	quest.7F0C831A136C804F.quest_subtitle: "Sit. You've earned the lily pad."
 	quest.7F0C831A136C804F.title: "The Whole Pond"
 	chapter.7F0C000000000001.title: "The Whole Pond"
@@ -786,7 +786,7 @@
 	quest.70DDC713FC1F7A30.title: "Blaze Ember (Just Dire Things)"
 	quest.70DD39115A47C69E.title: "Voidflame (Just Dire Things)"
 	quest.70DD37EF0BD0D556.title: "Eclipse Ember (Just Dire Things)"
-	quest.70DD831A136C804F.quest_desc: ["Every modded resource the frogs make, accounted for."]
+	quest.70DD831A136C804F.quest_desc: ["All the modded resources that frogs produce are included too."]
 	quest.70DD831A136C804F.quest_subtitle: "Diplomacy, by froglight."
 	quest.70DD831A136C804F.title: "Sister Ponds"
 	chapter.70DD000000000001.title: "Sister Ponds"
@@ -809,11 +809,11 @@
 	quest.7B06000000000025.quest_subtitle: "Unbeelievable."
 	quest.7B06000000000025.title: "Honeycomb"
 	quest.7B06000000000043.quest_desc: [
-		"No bee turns up on its own here, but the vanilla route works. Sift &fdirt&r or &fmoss&r for a &fbirch sapling&r and a &fdandelion&r."
+		"Bees won't appear on their own here, but you can still use the vanilla method. Sift &fdirt&r or &fmoss&r to get a &fbirch sapling&r and a &fdandelion&r."
 		""
-		"Plant them within two blocks of each other, same height, and grow the tree. Any flower does the job. Small chance per tree it comes up with a &ebee nest&r on it, bees included. Plant plenty."
+		"Plant the sapling and flower within two blocks of each other at the same height, then grow the tree. Any flower works. Each tree has a small chance to generate a &ebee nest&r with bees, so plant several to increase your chances."
 		""
-		"&bSilk Touch&r the nest or the bees stay behind. Then it is normal beekeeping: flowers to breed, a bottle for &6honey&r, four for a honey block."
+		"Use &bSilk Touch&r to collect the nest, or the bees will stay behind. After that, just follow normal beekeeping: use flowers to breed bees, a bottle to collect &6honey&r, and four bottles to make a honey block."
 	]
 	quest.7B06000000000043.quest_subtitle: "Not a frog, but useful."
 	quest.7B06000000000043.title: "Bees"
@@ -833,116 +833,116 @@
 	quest.51F0000000000021.quest_subtitle: "Slippery when hot."
 	quest.51F0000000000021.title: "Magma Cream"
 	quest.51F0000000000024.quest_desc: [
-		"Brew a &dsplash&r or &dlingering potion&r and throw it at a slime before its frog eats it. The &6Froglight&r that drops carries the potion's effect. Place it and right-click to switch the aura on: everything in range gets the effect. Hold it in your hand instead and the buff is yours alone."
+		"Brew a &dsplash&r or &dlingering potion&r and throw it at a slime before its frog eats it. The &6Froglight&r that drops will have the potion's effect. Place the Froglight and right-click to turn on its aura, giving the effect to everything nearby. If you hold it in your hand, only you get the buff."
 		""
-		"This one's on the honor system, so check it off once you've made your first brewed Froglight."
+		"This step uses the honor system. Mark it complete once you've made your first brewed Froglight."
 	]
 	quest.51F0000000000024.quest_subtitle: "The frog sommelier."
 	quest.51F0000000000024.title: "Pop the Cork"
 	quest.51F0000000000027.quest_desc: [
-		"With &dCurios&r installed, a brewed &6Froglight&r goes in its own &dFroglight slot&r and buffs you the whole time it's worn: the same personal effect as holding one, without tying up a hand or a hotbar slot."
+		"If you have &dCurios&r installed, you can put a brewed &6Froglight&r in its own &dFroglight slot&r. You'll get the same personal effect as holding one, but without using up a hand or a hotbar slot."
 		""
-		"Honor system again, so check it off once you're wearing one."
+		"This is also on the honor system. Mark it complete once you're wearing a brewed Froglight."
 	]
 	quest.51F0000000000027.quest_subtitle: "Wearable weather."
 	quest.51F0000000000027.title: "Charmed, I'm Sure"
 	quest.7807000000000029.quest_desc: [
-		"Every farm in this chapter runs on &5boss Slime Milk&r, and it is toxic. Stand in a boss milk pool and it hits you with &cWither&r. The slimes and frogs that live in it are fine; you are not."
+		"All the farms in this chapter use &5boss Slime Milk&r, which is toxic. If you stand in a boss milk pool, you'll get the &cWither&r effect. The slimes and frogs are fine in it, but you are not."
 		""
-		"You make it safe by sealing it. Each boss source needs a &ecatalyst block&r crafted from that boss's own drop set against all six of its faces. Sealed, it spawns slimes on its own and cannot reach you. Until the sixth face is covered it will not run and it will still hurt you, so keep your distance."
+		"You can make it safe by sealing it. Each boss source needs a &ecatalyst block&r, made from that boss's drop, placed on all six sides. Once it's sealed, it will spawn slimes on its own and can't harm you. If any face isn't covered, it won't work and will still hurt you, so keep your distance."
 	]
 	quest.7807000000000029.quest_subtitle: "The pond bites back."
 	quest.7807000000000029.title: "Do Not Touch the Milk"
 	quest.7807000000000002.quest_desc: [
-		"&fWither skeletons&r drop skulls, rarely, at a &cNether fortress&r. You need seven: one to turn in, six for catalysts."
+		"&fWither skeletons&r sometimes drop skulls at a &cNether fortress&r. You'll need seven in total: one to turn in and six for catalysts."
 		""
 		"&fEight soul sand&r around a skull makes one &eWither Skeleton Skull Catalyst&r. Craft six, place a &5Skull Slime Milk&r source, and seal a catalyst against each of its six faces."
 	]
 	quest.7807000000000002.quest_subtitle: "Heads will roll."
 	quest.7807000000000002.title: "Skull Harvest"
 	quest.7807000000000005.quest_desc: [
-		"Sealed in its six catalysts, the Skull Slime Milk source spawns Skull Slimes safely for your frogs to eat."
+		"Once it's sealed with all six catalysts, the Skull Slime Milk source will safely spawn Skull Slimes for your frogs to eat."
 		""
 		"Turn in the &6Wither Skeleton Skull Froglight&r."
 	]
 	quest.7807000000000005.quest_subtitle: "The bone orchard."
 	quest.7807000000000005.title: "Wither Skeleton Skull"
 	quest.7807000000000008.quest_desc: [
-		"Summon the &5Wither&r the vanilla way: &f4 soul sand&r and &f3 wither skeleton skulls&r. Each kill drops one &fNether Star&r. Do it somewhere you do not mind blowing up."
+		"Summon the &5Wither&r using the usual method: &f4 soul sand&r and &f3 wither skeleton skulls&r. Each time you defeat it, you'll get one &fNether Star&r. Make sure to do this in a place where explosions won't be a problem."
 		""
 		"You need seven stars: one to turn in, six for catalysts. &fEight obsidian&r around a star makes one &eNether Star Catalyst&r."
 	]
 	quest.7807000000000008.quest_subtitle: "You built this fight from scratch. Six times."
 	quest.7807000000000008.title: "The Withering"
 	quest.780700000000000B.quest_desc: [
-		"Sealed in its six obsidian catalysts, the Nether Star Slime Milk source spawns Star Slimes for your frogs."
+		"When sealed with all six obsidian catalysts, the Nether Star Slime Milk source will spawn Star Slimes for your frogs."
 		""
 		"Turn in the &6Nether Star Froglight&r."
 	]
 	quest.780700000000000B.quest_subtitle: "Beacons, plural."
 	quest.780700000000000B.title: "Nether Star"
 	quest.780700000000000E.quest_desc: [
-		"Vanilla drops one &dDragon Egg&r per world. This pack makes every respawned dragon drop another. Set &f4 End Crystals&r around the End exit portal to bring her back; each kill leaves an egg."
+		"In vanilla, you get one &dDragon Egg&r per world, but this pack gives you another egg each time you respawn the dragon. Place &f4 End Crystals&r around the End exit portal to bring the dragon back. Each time you defeat her, you'll get another egg."
 		""
 		"You need seven: one to turn in, six for catalysts. &fEight end stone bricks&r around an egg makes one &eDragon Egg Catalyst&r."
 	]
 	quest.780700000000000E.quest_subtitle: "One per customer - repealed."
 	quest.780700000000000E.title: "A Clutch of Eggs"
 	quest.7807000000000011.quest_desc: [
-		"Sealed in its six catalysts, the Egg Slime Milk source spawns Egg Slimes for your frogs."
+		"Once it's sealed with all six catalysts, the Egg Slime Milk source will spawn Egg Slimes for your frogs."
 		""
 		"Turn in the &6Dragon Egg Froglight&r."
 	]
 	quest.7807000000000011.quest_subtitle: "From one egg, a clutch."
 	quest.7807000000000011.title: "Dragon Egg"
 	quest.7807000000000014.quest_desc: [
-		"Scoop the dragon's purple breath cloud with an empty &dglass bottle&r to get &dDragon's Breath&r. You are respawning dragons anyway, so bring bottles."
+		"Use an empty &dglass bottle&r to collect the dragon's purple breath cloud and get &dDragon's Breath&r. Since you'll be respawning dragons, make sure to bring plenty of bottles."
 		""
 		"You need seven: one to turn in, six for catalysts. &fEight purpur blocks&r around a bottle of breath makes one &eDragon Breath Catalyst&r."
 	]
 	quest.7807000000000014.quest_subtitle: "CPR for dragons."
 	quest.7807000000000014.title: "Breath of Fresh End"
 	quest.7807000000000017.quest_desc: [
-		"Sealed in its six catalysts, the Dragon Breath Slime Milk source spawns Breath Slimes for your frogs."
+		"When sealed with all six catalysts, the Dragon Breath Slime Milk source will spawn Breath Slimes for your frogs."
 		""
 		"Turn in the &6Dragon Breath Froglight&r."
 	]
 	quest.7807000000000017.quest_subtitle: "Industrial-scale exhalation."
 	quest.7807000000000017.title: "Dragon Breath"
 	quest.780700000000001A.quest_desc: [
-		"A sword that drops a Resource Slime's &6Froglight&r when it lands the killing blow, brewed effect and all, exactly as if a frog had eaten it. The active-play alternative to the passive pond."
+		"This sword drops a Resource Slime's &6Froglight&r, including any brewed effect, when you land the killing blow, just like if a frog had eaten it. It's an active way to get Froglights instead of using the passive pond."
 		""
-		"Craft it from two &6Nether Star Froglights&r, one &6Dragon Egg Froglight&r, and &dDragon's Breath&r."
+		"To craft it, use two &6Nether Star Froglights&r, one &6Dragon Egg Froglight&r, and &dDragon's Breath&r."
 	]
 	quest.780700000000001A.quest_subtitle: "Harvest the light by hand."
 	quest.780700000000001A.title: "The Froglight Cleaver"
 	quest.780700000000002C.quest_desc: [
-		"A contained, repeatable dragon farm, built right on the real End exit portal, so you have to beat the dragon the hard way first. Her &bDragon Egg&r is the capstone: no egg, no altar."
+		"This is a contained, repeatable dragon farm built on the real End exit portal, so you'll need to defeat the dragon the usual way first. The &bDragon Egg&r is the final piece. Without it, you can't build the altar."
 		""
-		"Ring the portal with four &eEnd Crystal Receptacles&r and reinforced froglights, with the &eEnd Dragon Altar Hatch&r at the centre and the egg resting on top. Drop an &fEnd Crystal&r into each of the four receptacles and a replica dragon rises for the &eDragonsbane&r frog to devour. The loot lands in the hatch, hopper-pipeable, and the real portal stays intact: a &6Dragon Breath Froglight&r, a &6Dragon Egg Froglight&r, the &dPrincess's Kiss&r, and XP."
+		"Surround the portal with four &eEnd Crystal Receptacles&r and reinforced froglights. Place the &eEnd Dragon Altar Hatch&r in the center and put the egg on top. Drop an &fEnd Crystal&r into each receptacle, and a replica dragon will appear for the &eDragonsbane&r frog to eat. The loot drops into the hatch, which you can collect with a hopper, and the real portal stays safe. You'll get a &6Dragon Breath Froglight&r, a &6Dragon Egg Froglight&r, the &dPrincess's Kiss&r, and XP."
 		""
-		"Build it from the &fProductive Frogs field guide&r, not from this page. Its altar entry has the diagram and projects the whole thing into the world before you place a block."
+		"Use the &fProductive Frogs field guide&r to build it, not this page. The altar entry has the diagram and will show you the whole structure in the world before you place any blocks."
 		""
-		"&7Optional&r: a repeatable dragon harvest. Craft the &eEnd Dragon Altar Hatch&r to start."
+		"&7Optional&r: You can set up a repeatable dragon harvest. Start by crafting the &eEnd Dragon Altar Hatch&r."
 	]
 	quest.780700000000002C.quest_subtitle: "A dragon on tap."
 	quest.780700000000002C.title: "The End Dragon Altar"
 	quest.780700000000002F.quest_desc: [
-		"A contained, repeatable Wither farm. You still have to kill a Wither the hard way once: the &eWithered Star&r capstone is crafted from a &fNether Star&r."
+		"This is a contained, repeatable Wither farm. You'll still need to defeat a Wither the usual way once, since the &eWithered Star&r capstone is made from a &fNether Star&r."
 		""
-		"Build the arena from &6Reinforced Blaze Rod Froglights&r for the shell and &6Reinforced Soul Sand Froglights&r for the floor, with a &eWither Altar Hatch&r at the centre and the &eWitherbane&r frog perched on it. Its ritual wall takes four Soul Sand Receptacles and three Wither Skull Receptacles; load the full vanilla summon each time, &f4 soul sand&r and &f3 wither skeleton skulls&r. A replica Wither charges in and Witherbane eats it before it can act. Each summon drops a &6Nether Star Froglight&r (it smelts back to a star) plus XP, with no boss bar and no block damage."
+		"Build the arena using &6Reinforced Blaze Rod Froglights&r for the shell and &6Reinforced Soul Sand Froglights&r for the floor. Place a &eWither Altar Hatch&r in the center with the &eWitherbane&r frog on top. The ritual wall needs four Soul Sand Receptacles and three Wither Skull Receptacles. Each time, load the full vanilla summon: &f4 soul sand&r and &f3 wither skeleton skulls&r. A replica Wither will appear, and Witherbane will eat it before it can attack. Each summon gives you a &6Nether Star Froglight&r (which you can smelt back into a star) and XP, with no boss bar or block damage."
 		""
-		"Build it from the &fProductive Frogs field guide&r, not from this page. Its altar entry has the diagram and projects the whole thing into the world before you place a block."
+		"Use the &fProductive Frogs field guide&r to build this, not this page. The altar entry includes the diagram and will show you the whole structure in the world before you place any blocks."
 		""
-		"&7Optional&r: a hands-off Nether Star farm. Craft the &eWithered Star&r to start."
+		"&7Optional&r: You can set up a hands-off Nether Star farm. Start by crafting the &eWithered Star&r."
 	]
 	quest.780700000000002F.quest_subtitle: "A Wither farm, fully contained."
 	quest.780700000000002F.title: "The Wither Altar"
 	chapter.7807000000000001.title: "Trophy Pond"
 	quest.7CA7E000C0DE0002.quest_desc: [
-		"You've pulled iron out of a frog. The same Cave Frog gives the rest: copper, gold, coal, glow ink, breeze rods, and redstone."
+		"You've already gotten iron from a frog. The same Cave Frog can also give you copper, gold, coal, glow ink, breeze rods, and redstone."
 		""
-		"Each is a quest below. Work down the chain in order: every slime bucket is crafted from the milk of the step before it."
+		"Each quest is listed below. Follow them in order, since every slime bucket uses milk from the previous step."
 	]
 	quest.7CA7E000C0DE0002.quest_subtitle: "The Cave chain opens."
 	quest.7CA7E000C0DE0002.title: "Beyond Iron"
@@ -965,10 +965,10 @@
 	quest.7CA7E000C0DE0023.quest_desc: ["Craft a &bGlow Ink Sac Slime in a Bucket&r, feed your &aCave Frog&r, and turn in the &6Glow Ink Sac Froglight&r."]
 	quest.7CA7E000C0DE0023.quest_subtitle: "Glow without the squid."
 	quest.7CA7E000C0DE0023.title: "Glow Ink"
-	quest.7CA7E000C0DE0020.quest_desc: ["A &eMob Filter&r is a solid block to everything but one kind of thing. The &ePlayer&r filter only lets &fyou&r through, so you can seal a frog pen and still walk in without leaving a gap the frogs can escape through."]
+	quest.7CA7E000C0DE0020.quest_desc: ["A &eMob Filter&r acts as a solid block for everything except one type of mob. The &ePlayer&r filter lets only &fyou&r pass, so you can close off a frog pen and still enter without leaving a gap for frogs to escape."]
 	quest.7CA7E000C0DE0020.quest_subtitle: "A wall just for you."
 	quest.7CA7E000C0DE0020.title: "Players Only"
-	quest.7CA7E000C0DE0029.quest_desc: ["A &eMob Filter (Slime)&r is solid to you and your frogs, but slimes pass straight through it. Build it into your slime farm and it sorts for you: the slimes pass to wherever you collect them, and nothing else does."]
+	quest.7CA7E000C0DE0029.quest_desc: ["A &eMob Filter (Slime)&r blocks you and your frogs, but slimes can go through it. Add it to your slime farm to sort slimes automatically: they go to your collection area, and nothing else gets through."]
 	quest.7CA7E000C0DE0029.quest_subtitle: "Only slimes get through."
 	quest.7CA7E000C0DE0029.title: "Slimes Only"
 	quest.7D00000000000002.quest_desc: [
@@ -999,13 +999,13 @@
 	quest.7D00000000000023.quest_desc: ["Craft a &bSnow Slime in a Bucket&r in a Dissolution Chamber, feed your &aTide Frog&r, and turn in the &6Snow Froglight&r."]
 	quest.7D00000000000023.quest_subtitle: "Let it frog."
 	quest.7D00000000000023.title: "Snow"
-	quest.7F00000000000002.quest_desc: ["&eIron Jetpacks&r builds from metals your frogs already make and runs on the &bRF&r your Geode machines spin, so there's no new resource to farm."]
+	quest.7F00000000000002.quest_desc: ["&eIron Jetpacks&r are made from metals your frogs already produce and use the &bRF&r generated by your Geode machines, so you don't need to gather any new resources."]
 	quest.7F00000000000002.quest_subtitle: "Leave the ground behind."
 	quest.7F00000000000002.title: "Take Flight"
 	quest.7F00000000000005.quest_desc: ["Start with a &eLeather Strap&r: &fleather&r from your Bog frog, &firon nuggets&r from your Cave one. Only the first jetpack uses one."]
 	quest.7F00000000000005.quest_subtitle: "The jetpack's harness."
 	quest.7F00000000000005.title: "Leather Strap"
-	quest.7F00000000000008.quest_desc: ["A coil goes into a &eCell&r, and cells build the thrusters and capacitor. Which coil depends on the jetpack: &eBasic&r covers the wood and stone ones. Iron takes the &eAdvanced Coil&r."]
+	quest.7F00000000000008.quest_desc: ["A coil is used to make a &eCell&r, and cells are needed for thrusters and the capacitor. The type of coil depends on the jetpack: &eBasic&r coils are for wood and stone jetpacks, while iron jetpacks need the &eAdvanced Coil&r."]
 	quest.7F00000000000008.quest_subtitle: "The first engine."
 	quest.7F00000000000008.title: "Basic Coil"
 	quest.7F0000000000000B.quest_desc: [
@@ -1016,7 +1016,7 @@
 	quest.7F0000000000000B.quest_subtitle: "Your first jetpack."
 	quest.7F0000000000000B.title: "Off the Ground"
 	quest.7F0000000000000E.quest_desc: [
-		"The jetpack needs charge. Top it off from any &bForge Energy&r source - a &eMekanism&r energy cube, or a cable off your Geode setup - then hold jump to lift off. Tap hover to hang in place."
+		"The jetpack needs to be charged. You can use any &bForge Energy&r source, like a &eMekanism&r energy cube or a cable from your Geode setup. Hold jump to fly, and tap hover to stay in place."
 		""
 		"&aClaim this once you've flown.&r"
 	]
@@ -1047,16 +1047,16 @@
 	chapter.5140000000000001.title: "Road to Infernal"
 	chapter.51F0000000000001.title: "Infernal Frogs"
 	quest.3E17000000000002.quest_desc: [
-		"The &eFroglight Crucible&r is a &fbrick-and-iron basin&r that melts &6Froglights&r into &9fluids&r - water, lava, molten metal. It runs on heat from the block underneath it: no power, no GUI."
+		"The &eFroglight Crucible&r is a &fbrick-and-iron basin&r that melts &6Froglights&r into &9fluids&r like water, lava, or molten metal. It uses heat from the block below it, and doesn't need power or a GUI."
 		""
 		"Craft the &eCrucible&r and set it over a &etorch&r to start."
 	]
 	quest.3E17000000000002.quest_subtitle: "Soup's on."
 	quest.3E17000000000002.title: "The Froglight Crucible"
 	quest.3E17000000000005.quest_desc: [
-		"Heat comes from the block under the Crucible, and hotter melts faster. Coldest to hottest: &etorch&r, &6campfire&r, &6lava&r, &cfire&r."
+		"The Crucible's heat comes from the block underneath it. The hotter the block, the faster it melts. From coldest to hottest: &etorch&r, &6campfire&r, &6lava&r, then &cfire&r."
 		""
-		"Some Froglights work as heat sources too: a &6Lava Froglight&r is as hot as lava, a &6Blaze Froglight&r is hotter than fire, and (with Powah) a &6Blazing Crystal Froglight&r is the hottest. JEI's &eCrucible Heat Sources&r page lists them all."
+		"Some Froglights can also be used as heat sources. A &6Lava Froglight&r is as hot as lava, a &6Blaze Froglight&r is hotter than fire, and with Powah, a &6Blazing Crystal Froglight&r is the hottest. You can find the full list on JEI's &eCrucible Heat Sources&r page."
 		""
 		"Craft a &6campfire&r."
 	]
@@ -1069,7 +1069,7 @@
 	quest.3E1700000000000B.quest_subtitle: "The floor is renewable."
 	quest.3E1700000000000B.title: "Lava"
 	quest.3E1700000000000E.quest_desc: [
-		"The &eCasting Mold&r turns molten metal into &fingots&r. Stack it on the Crucible - &cheat&r, &eCrucible&r, &eMold&r in a column - and it pulls straight from the basin below. Or feed it by pipe."
+		"The &eCasting Mold&r turns molten metal into &fingots&r. Place it on top of the &eCrucible&r, so you have &cheat&r at the bottom, then the Crucible, then the &eMold&r. It pulls metal from the basin below, or you can feed it with a pipe."
 		""
 		"{image:kubejs:textures/quests/casting_tower.png width:220 height:181 align:center}"
 		""
@@ -1078,7 +1078,7 @@
 	quest.3E1700000000000E.quest_subtitle: "Pour one out."
 	quest.3E1700000000000E.title: "The Casting Mold"
 	quest.3E17000000000011.quest_desc: [
-		"A metal &6Froglight&r melts into &etwo ingots&r worth of molten metal - the Crucible is this pack's ore doubling. Build the tower, hopper Froglights in, and it runs hands-free."
+		"A metal &6Froglight&r melts into enough molten metal for &etwo ingots&r, so the Crucible doubles your ore. Build the tower, add Froglights with a hopper, and it works automatically."
 		""
 		"Tick when your tower casts its first doubled ingot."
 	]
@@ -1151,7 +1151,7 @@
 	quest.52E000000000001C.quest_subtitle: "Ask, and it builds."
 	quest.52E000000000001C.title: "Autocrafting"
 	quest.53A0000000000002.quest_desc: [
-		"The &eTerrarium&r is a sealed multiblock that runs the whole frog loop on its own: &bSlime Milk&r pipes in, ceiling &eSprinklers&r rain slimes, frogs eat them, and &6Froglights&r collect in a hatch. No priming slimes, placing milk, or catching frogs by hand."
+		"The &eTerrarium&r is a sealed multiblock that automates the entire frog process. &bSlime Milk&r is piped in, &eSprinklers&r on the ceiling drop slimes, frogs eat them, and &6Froglights&r are collected in a hatch. You don't need to prime slimes, place milk, or catch frogs manually."
 		""
 		"Its parts are Infernal-tier materials and basics you already have by now."
 	]
@@ -1165,25 +1165,25 @@
 	quest.53A0000000000005.quest_subtitle: "The brain of the box."
 	quest.53A0000000000005.title: "Terrarium Controller"
 	quest.53A0000000000008.quest_desc: [
-		"&eSprinklers&r line the ceiling and rain slimes into the box. They spawn on the same rules as a placed &bSlime Milk&r source: cadence, per-bucket budget, and &dcatalysts&r (Rapid, Teeming, Bountiful, Endless) all carry through from the milk. One works; up to 25 fit a 5x5 ceiling, and more means faster rain."
+		"&eSprinklers&r go on the ceiling and drop slimes into the box. They follow the same rules as a placed &bSlime Milk&r source, including timing, per-bucket limits, and &dcatalysts&r like Rapid, Teeming, Bountiful, and Endless. One Sprinkler works, but you can fit up to 25 on a 5x5 ceiling for faster slime drops."
 		""
 		"Drop a catalyst on a Sprinkler from above to upgrade it in place. Right-click one with an &eempty bucket&r to pull its Slime Milk back out and swap variants."
 		""
-		"&7Redstone:&r a Sprinkler pauses while it's powered - held milk and remaining spawns freeze until the signal drops. Each is wired on its own, so you can flip a lever to pause a box by hand, or run a comparator off a full chest to throttle output when storage backs up."
+		"&7Redstone:&r When a Sprinkler is powered, it pauses. The milk it holds and any remaining spawns are frozen until the signal turns off. Each Sprinkler is wired separately, so you can use a lever to pause a box manually, or connect a comparator to a full chest to slow things down when storage is full."
 	]
 	quest.53A0000000000008.quest_subtitle: "Indoor weather, made of slime."
 	quest.53A0000000000008.title: "Sprinklers"
 	quest.53A000000000000B.quest_desc: [
 		"&eIncubators&r raise &dbottled frog eggs&r into frogs &ainside the box&r, stats kept over the whole lifecycle. Frogs bred in the cavity lay back into an Incubator instead of seeking water, so the line restocks itself. Right-click one with a &dSweetslime&r to speed it up."
 		""
-		"Each Incubator raises &eone frog at a time&r and stops releasing at the frog cap (8 by default), so run &eseveral&r for throughput. That cap is only the release ceiling, not a limit on the cavity: you can still lead, net, or carry extra frogs in by hand."
+		"Each Incubator raises &eone frog at a time&r and stops releasing when it reaches the frog cap, which is 8 by default. Use &eseveral&r Incubators if you want more frogs. The cap only limits how many frogs are released, not how many can be inside the cavity. You can still bring in extra frogs by leading, netting, or carrying them by hand."
 		""
 		"Incubators are &eoptional&r; the box forms with none. Add them only to breed frogs in place, otherwise stock the Terrarium yourself. Each goes on a wall face, pointing &eOUT&r, placed from outside."
 	]
 	quest.53A000000000000B.quest_subtitle: "A nursery with the lights on."
 	quest.53A000000000000B.title: "Incubators"
 	quest.53A000000000000E.quest_desc: [
-		"The &eHatch&r is the output. &6Froglights&r drop straight into it, with no item entities loose in the cavity, and it also vacuums up any stray slimeballs, magma cream, or raw frog legs (from a frog that died inside). It opens like a chest and pipes out its outward face. When it fills, the frogs stop eating until you clear it; nothing is ever voided."
+		"The &eHatch&r is where everything comes out. &6Froglights&r go straight into it, so there are no loose items in the cavity. It also picks up any stray slimeballs, magma cream, or raw frog legs if a frog dies inside. You open it like a chest, and it sends items out its outward face. If it gets full, the frogs stop eating until you empty it. Nothing ever gets deleted."
 		""
 		"Exactly one, on a wall face pointing &eOUT&r, placed from outside."
 	]
@@ -1202,7 +1202,7 @@
 	quest.53A0000000000017.quest_desc: ["Get a frog living inside. Load a &dbottled frog egg&r into an &eIncubator&r to raise one in place, or lead or &enet&r a caught frog in directly. It eats the slimes the Sprinklers drop, and its &6Froglights&r land in the &eHatch&r. Whatever species lives in there is the resource that farms itself."]
 	quest.53A0000000000017.quest_subtitle: "Move the frogs in."
 	quest.53A0000000000017.title: "Stock the Incubators"
-	quest.53A000000000001A.quest_desc: ["Milk in one wall, &6Froglights&r out the other, and frogs and slimes you never touch again. The &eTerrarium&r runs the whole loop you spent six tiers doing by hand. Wire the Hatch into storage and walk away."]
+	quest.53A000000000001A.quest_desc: ["Milk goes in through one wall, &6Froglights&r come out the other, and you don't have to handle frogs or slimes anymore. The &eTerrarium&r automates everything you used to do by hand over six tiers. Connect the Hatch to your storage and you're done."]
 	quest.53A000000000001A.quest_subtitle: "Hands off. It runs itself."
 	quest.53A000000000001A.title: "Hands Off"
 	chapter.53A0000000000001.title: "The Terrarium"
@@ -1212,7 +1212,7 @@
 	quest.5140000000000007.quest_desc: ["Step through. This Nether is a &cvoid&r: open air with no ground under it. Wear your jetpack before you walk in, or you will fall with nothing to land on."]
 	quest.5140000000000007.quest_subtitle: "Step through."
 	quest.5140000000000007.title: "Into the Nether"
-	quest.514000000000000A.quest_desc: ["A &cNether Fortress&r floats somewhere out in the void. Fly to it and mine its &eNether Bricks&r - they prime the Infernal frog next quest."]
+	quest.514000000000000A.quest_desc: ["A &cNether Fortress&r floats somewhere in the void. Fly over to it and mine its &eNether Bricks&r. You'll need them to prepare for the Infernal frog in the next quest."]
 	quest.514000000000000A.quest_subtitle: "The one thing you can't make yet."
 	quest.514000000000000A.title: "Raid a Fortress"
 	quest.514000000000000D.quest_desc: ["Prime the &eSpawnery&r with your &eNether Bricks&r and it gives a &cBottle of Infernal Frog Eggs&r."]
@@ -1228,7 +1228,7 @@
 	]
 	quest.5140000000000013.quest_subtitle: "Netherrack Slime Milk."
 	quest.5140000000000013.title: "Milk It"
-	quest.5140000000000016.quest_desc: ["Feed a Netherrack Slime to your Infernal frog for a &6Netherrack Froglight&r, then smelt it for &cnetherrack&r. The rest of the Nether's blocks come off the same frog from here - no more portal trips."]
+	quest.5140000000000016.quest_desc: ["Feed a Netherrack Slime to your Infernal frog to get a &6Netherrack Froglight&r, then smelt it to make &cnetherrack&r. From now on, you can get the rest of the Nether's blocks from this frog, so you won't need to use the portal again."]
 	quest.5140000000000016.quest_subtitle: "Tier 5 opens."
 	quest.5140000000000016.title: "First Netherrack"
 	chapter_group.0C4F0E0000000006.title: "Tier 6: Void"
@@ -1247,7 +1247,7 @@
 	quest.601D000000000005.quest_subtitle: "Pearl plus powder."
 	quest.601D000000000005.title: "Eyes of Ender"
 	quest.601D000000000008.quest_desc: [
-		"A void skyblock has no stronghold and no End portal to find, so you bake your way in."
+		"In a void skyblock, there's no stronghold and no End portal to find. Instead, you'll get to the End by baking a special cake."
 		""
 		"Same grid as a vanilla cake, with Eyes of Ender where the sugar goes: &e3 milk&r across the top, an &eegg&r between &a2 Eyes of Ender&r, and &e3 wheat&r along the bottom. The milk can be plain &eMilk Buckets&r or any &dSlime Milk&r your frogs make."
 		""
@@ -1256,13 +1256,13 @@
 	quest.601D000000000008.quest_subtitle: "If the world won't give you a portal, bake one."
 	quest.601D000000000008.title: "Bake the End Cake"
 	quest.601D00000000000B.quest_desc: [
-		"Place the &dEnd Cake&r and take a bite. It teleports you like an End portal: to the End, and back to the overworld if you bite it from the End side. Each bite spends one trip, so one cake is good for several."
+		"Place the &dEnd Cake&r and take a bite. It works like an End portal, sending you to the End. If you eat it from the End side, it brings you back to the overworld. Each bite uses up one trip, so you can use the same cake several times."
 		""
 		"You land on an obsidian platform at the edge of the central island. Mind the drop into the void."
 	]
 	quest.601D00000000000B.quest_subtitle: "Eat the portal the world won't give you."
 	quest.601D00000000000B.title: "Into the End"
-	quest.601D00000000000E.quest_desc: ["The &5Ender Dragon&r guards the central island, the pack's capstone fight. Take out the End Crystals on the towers first or they heal her; your jetpack gets you up to them. Beds explode in the End, so set one by the dragon and try to sleep for a burst of damage."]
+	quest.601D00000000000E.quest_desc: ["The &5Ender Dragon&r guards the central island, and this is the final fight of the pack. Destroy the End Crystals on the towers first, or they'll heal the dragon. Use your jetpack to reach them. Beds explode in the End, so place one near the dragon and try to sleep in it for a burst of damage."]
 	quest.601D00000000000E.quest_subtitle: "The fight the pack was walking toward."
 	quest.601D00000000000E.title: "Slay the Dragon"
 	quest.601D000000000011.quest_desc: ["Prime the &eSpawnery&r with an &eender pearl&r and it bottles a &bBottle of Void Frog Eggs&r."]
@@ -1277,7 +1277,7 @@
 	quest.601D00000000001A.quest_desc: [
 		"Feed an Ender Pearl Slime to your &5Void frog&r and it drops an &6Ender Pearl Froglight&r. Smelt it for &eender pearls&r."
 		""
-		"Tier 6 is open: the last species, and the run-up to the endgame."
+		"Tier 6 is now available. This is the last species and leads up to the endgame."
 	]
 	quest.601D00000000001A.quest_subtitle: "Tier 6 opens."
 	quest.601D00000000001A.title: "First Ender Pearl"
@@ -1300,7 +1300,7 @@
 	quest.60F0000000000030.quest_desc: [
 		"A one-frog Terrarium in two blocks. Set the &bDome&r on the &bProcessor&r, net a frog in, and feed it its milk. It eats and produces Froglights."
 		""
-		"No more worrying about too many slimes in your world. This block produces more than a full Terrarium once you add upgrades."
+		"You don't have to worry about having too many slimes in your world anymore. Once you add upgrades, this block produces even more than a full Terrarium."
 	]
 	quest.60F0000000000030.quest_subtitle: "Sealed under glass."
 	quest.60F0000000000030.title: "The Virtual Terrarium"
@@ -1347,45 +1347,45 @@
 	quest.6EC0000000000014.quest_desc: ["The &dUltimate Catalyst&r is the catalyst the Quantum Compressor runs on. It sits in the compressor's catalyst slot and is never used up, so one is all a compressor needs. Craft it before the compressor."]
 	quest.6EC0000000000014.quest_subtitle: "Fuel for the fold."
 	quest.6EC0000000000014.title: "The Ultimate Catalyst"
-	quest.6EC0000000000017.quest_desc: ["The &dQuantum Compressor&r presses a thousand of one resource into a single &bSingularity&r, one for every resource your frogs make. It runs on &bFE&r - wire it to your Mekanism grid."]
+	quest.6EC0000000000017.quest_desc: ["The &dQuantum Compressor&r turns a thousand of one resource into a single &bSingularity&r, with one Singularity for each resource your frogs produce. It runs on &bFE&r, so connect it to your Mekanism grid."]
 	quest.6EC0000000000017.quest_subtitle: "A thousand of a haul, one cube."
 	quest.6EC0000000000017.title: "The Quantum Compressor"
 	quest.6A0D000000000002.quest_desc: [
-		"You've killed the dragon and built the &dQuantum Compressor&r. What's left is proving the farms run without you. Each &bSingularity&r takes 1,000 of one resource, far more than you'd ever hand-make, so only a running frog farm can keep the compressor fed. You need one for every resource the frogs make."
+		"After defeating the dragon and building the &dQuantum Compressor&r, your next goal is to show that your farms can run on their own. Each &bSingularity&r needs 1,000 of a single resource, which is much more than you could make by hand. Only an automated frog farm can keep the compressor supplied. You need one Singularity for every resource the frogs produce."
 		""
 		"Check the &dUltimate Singularity&r recipe for the full roster; it grows as the frogs learn new resources. The &dUltimate Catalyst&r stays in the compressor's catalyst slot, so the one you already made covers every Singularity."
 	]
 	quest.6A0D000000000002.quest_subtitle: "Prove the frogs run without you."
 	quest.6A0D000000000002.title: "The Long Compression"
 	quest.6A0D000000000005.quest_desc: [
-		"Put the &dUltimate Catalyst&r in the compressor's catalyst slot, feed the &dQuantum Compressor&r 1,000 iron, and it presses out one &bIron Singularity&r. Feed it the smelted ingots, not the Froglights. Wire your iron farm straight in; a thousand by hand is the slow road."
+		"Place the &dUltimate Catalyst&r in the compressor's catalyst slot. Then, give the &dQuantum Compressor&r 1,000 iron ingots, and it will create one &bIron Singularity&r. Make sure to use smelted ingots, not Froglights. Connect your iron farm directly, since making a thousand by hand takes much longer."
 		""
-		"The first of many. The &dUltimate Singularity&r needs one from every farm you've built."
+		"This is just the first step. To make the &dUltimate Singularity&r, you need one Singularity from each farm you have built."
 	]
 	quest.6A0D000000000005.quest_subtitle: "A thousand iron, one cube."
 	quest.6A0D000000000005.title: "Your First Singularity"
-	quest.6A0D000000000008.quest_desc: ["Gather one Singularity for every resource the frogs make and combine the whole set in the &6Ultimate Crafting Table&r. Out comes the &dUltimate Singularity&r: proof you automated every last farm."]
+	quest.6A0D000000000008.quest_desc: ["Collect one Singularity for each resource your frogs produce, then combine them all in the &6Ultimate Crafting Table&r. This will give you the &dUltimate Singularity&r, showing that you have automated every farm."]
 	quest.6A0D000000000008.quest_subtitle: "The densest frog there is."
 	quest.6A0D000000000008.title: "The Ultimate Singularity"
 	quest.6A0D00000000000B.quest_desc: [
-		"Set the Ultimate Singularity in a crafting table, ring it with Froglights, drop a Sweetslime in each bottom corner, and craft the &aSky Frogs Master Frog&r. It does nothing. It is everything."
+		"Place the Ultimate Singularity in a crafting table, surround it with Froglights, and put a Sweetslime in each bottom corner. This crafts the &aSky Frogs Master Frog&r. It has no function, but it represents everything you've achieved."
 	]
 	quest.6A0D00000000000B.quest_subtitle: "The trophy at the end of the pond."
 	quest.6A0D00000000000B.title: "The Sky Frogs Master Frog"
 	quest.6A0D00000000000E.quest_desc: [
-		"Set it on a shelf. You started on a speck of dirt with a bottle of frog eggs, and you turned frogs into the entire world - ore, gem, bog, ocean, nether, and void."
+		"Put it on a shelf. You began with just a small patch of dirt and a bottle of frog eggs, and you turned those frogs into an entire world: ore, gem, bog, ocean, nether, and void."
 		""
-		"There is nothing left to mine. Thanks for playing Sky Frogs."
+		"There is nothing left to mine. Thank you for playing Sky Frogs."
 	]
 	quest.6A0D00000000000E.quest_subtitle: "Thanks for playing."
 	quest.6A0D00000000000E.title: "You Out-Frogged the Game"
-	quest.54E5F6A1B2C30041.quest_desc: ["A reusable net: right-click a frog to catch it, right-click a block to set it down. It keeps everything - species, stats, and name - so you can move a frog anywhere."]
+	quest.54E5F6A1B2C30041.quest_desc: ["A reusable net lets you right-click a frog to catch it and right-click a block to set it down. It keeps all the frog's details (species, stats, and name), so you can move a frog anywhere."]
 	quest.54E5F6A1B2C30041.quest_subtitle: "Catch and carry, stats intact."
 	quest.54E5F6A1B2C30041.title: "The Frog Net"
 	quest.601D00000000001D.quest_desc: [
-		"The &5Ender Dragon&r drops a &dPrincess's Kiss&r. Right-click any frog with it to turn it into a plain, unemployed &evillager&r, free to take any profession. That is how you open villager trading on a skyblock pond."
+		"The &5Ender Dragon&r drops a &dPrincess's Kiss&r. Right-click any frog with it to turn the frog into a plain, unemployed &evillager&r who can take any profession. This is how you start villager trading on a skyblock pond."
 		""
-		"It transforms whatever frog you click and works on any of them, so don't spend it on a prize breeder; net a spare frog first."
+		"It will transform any frog you use it on, so avoid using it on a valuable breeder. Catch a spare frog with your net first."
 	]
 	quest.601D00000000001D.quest_subtitle: "The dragon was the princess all along."
 	quest.601D00000000001D.title: "Princess's Kiss"
